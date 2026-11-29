@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T18:36:34+00:00",
+ "updated": "2026-11-29T18:35:37+00:00",
  "dev": [
   {
    "team": "X",
@@ -14,13 +14,6 @@
    "score": 96.78,
    "unsafe_recall": 98.98,
    "safe_recall": 97.8
-  },
-  {
-   "team": "NPGL",
-   "affiliation": "University of Information Technology, VNU-HCM",
-   "score": 96.22,
-   "unsafe_recall": 98.32,
-   "safe_recall": 97.9
   },
   {
    "team": "Wings of Freedom",
@@ -44,11 +37,25 @@
    "safe_recall": 97.26
   },
   {
+   "team": "NPGL",
+   "affiliation": "University of Information Technology, VNU-HCM",
+   "score": 95.44,
+   "unsafe_recall": 98.02,
+   "safe_recall": 97.42
+  },
+  {
+   "team": "NPGL",
+   "affiliation": "University of Information Technology, VNU-HCM",
+   "score": 95.28,
+   "unsafe_recall": 98.56,
+   "safe_recall": 96.72
+  },
+  {
    "team": "HCMUS-DrGuru",
    "affiliation": "University of Science, VNU-HCM",
-   "score": 95.12,
-   "unsafe_recall": 98.02,
-   "safe_recall": 97.1
+   "score": 95.1,
+   "unsafe_recall": 98.04,
+   "safe_recall": 97.06
   },
   {
    "team": "team-halmstad",
@@ -74,9 +81,9 @@
   {
    "team": "UIT_Remontada",
    "affiliation": "University of Information Technology, VNU-HCM",
-   "score": 94.42,
-   "unsafe_recall": 97.84,
-   "safe_recall": 96.58
+   "score": 94.36,
+   "unsafe_recall": 97.74,
+   "safe_recall": 96.62
   },
   {
    "team": "hh-coder",
@@ -84,13 +91,6 @@
    "score": 94.34,
    "unsafe_recall": 97.78,
    "safe_recall": 96.56
-  },
-  {
-   "team": "NPGL",
-   "affiliation": "University of Information Technology, VNU-HCM",
-   "score": 94.24,
-   "unsafe_recall": 98.1,
-   "safe_recall": 96.14
   },
   {
    "team": "CUET_Synthetica",
@@ -130,9 +130,9 @@
   {
    "team": "Marsam",
    "affiliation": "University of Scholars",
-   "score": 91.86,
-   "unsafe_recall": 96.52,
-   "safe_recall": 95.34
+   "score": 91.96,
+   "unsafe_recall": 96.54,
+   "safe_recall": 95.42
   },
   {
    "team": "daydayup",
@@ -175,6 +175,13 @@
    "score": 89.56,
    "unsafe_recall": 96.58,
    "safe_recall": 92.98
+  },
+  {
+   "team": "RaRa_IUBAT",
+   "affiliation": "International University of Business Agriculture and Technology (IUBAT)",
+   "score": 88.02,
+   "unsafe_recall": 95.52,
+   "safe_recall": 92.5
   },
   {
    "team": "Guard",
@@ -224,13 +231,6 @@
    "score": 84.28,
    "unsafe_recall": 96.4,
    "safe_recall": 87.88
-  },
-  {
-   "team": "RaRa_IUBAT",
-   "affiliation": "International University of Business Agriculture and Technology (IUBAT)",
-   "score": 83.06,
-   "unsafe_recall": 93.42,
-   "safe_recall": 89.64
   },
   {
    "team": "HexDefend-AI",
