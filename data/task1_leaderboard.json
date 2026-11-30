@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T18:35:37+00:00",
+ "updated": "2026-11-30T18:36:09+00:00",
  "dev": [
   {
    "team": "Linguistic Slayers",
@@ -7,29 +7,29 @@
    "score": 99.4
   },
   {
-   "team": "Team M2B",
-   "affiliation": "Brac University",
-   "score": 99.2
-  },
-  {
    "team": "VNNZ",
    "affiliation": "Independent",
    "score": 99.0
   },
   {
-   "team": "Anonymous",
+   "team": "Team M2B",
+   "affiliation": "Brac University",
+   "score": 99.0
+  },
+  {
+   "team": "A",
    "affiliation": "Team001",
    "score": 97.4
+  },
+  {
+   "team": "RaRa_IUBAT",
+   "affiliation": "International University of Business Agriculture and Technology (IUBAT)",
+   "score": 97.2
   },
   {
    "team": "StrongWomen",
    "affiliation": "University of Information Technology, VNU-HCM",
    "score": 97.0
-  },
-  {
-   "team": "RaRa_IUBAT",
-   "affiliation": "International University of Business Agriculture and Technology (IUBAT)",
-   "score": 96.8
   },
   {
    "team": "Triptych",
@@ -42,6 +42,11 @@
    "score": 94.6
   },
   {
+   "team": "SAA",
+   "affiliation": "BRAC University",
+   "score": 93.6
+  },
+  {
    "team": "Semantix",
    "affiliation": "University of Asia Pacific",
    "score": 93.4
@@ -52,14 +57,9 @@
    "score": 93.2
   },
   {
-   "team": "SAA",
-   "affiliation": "BRAC University",
-   "score": 85.4
-  },
-  {
    "team": "Hypertuner",
    "affiliation": "IUBAT - International University of Business Agriculture and Technology",
-   "score": 76.6
+   "score": 78.6
   },
   {
    "team": "SOLID",

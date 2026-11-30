@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T18:35:37+00:00",
+ "updated": "2026-11-30T18:36:09+00:00",
  "dev": [
   {
    "team": "X",
@@ -30,6 +30,13 @@
    "safe_recall": 97.58
   },
   {
+   "team": "NPGL",
+   "affiliation": "University of Information Technology, VNU-HCM",
+   "score": 95.96,
+   "unsafe_recall": 98.58,
+   "safe_recall": 97.38
+  },
+  {
    "team": "CUET_AL_Masaar",
    "affiliation": "CUET",
    "score": 95.94,
@@ -37,11 +44,11 @@
    "safe_recall": 97.26
   },
   {
-   "team": "NPGL",
-   "affiliation": "University of Information Technology, VNU-HCM",
-   "score": 95.44,
-   "unsafe_recall": 98.02,
-   "safe_recall": 97.42
+   "team": "HCMUS-DrGuru",
+   "affiliation": "University of Science, VNU-HCM",
+   "score": 95.4,
+   "unsafe_recall": 98.18,
+   "safe_recall": 97.22
   },
   {
    "team": "NPGL",
@@ -49,13 +56,6 @@
    "score": 95.28,
    "unsafe_recall": 98.56,
    "safe_recall": 96.72
-  },
-  {
-   "team": "HCMUS-DrGuru",
-   "affiliation": "University of Science, VNU-HCM",
-   "score": 95.1,
-   "unsafe_recall": 98.04,
-   "safe_recall": 97.06
   },
   {
    "team": "team-halmstad",
@@ -107,6 +107,13 @@
    "safe_recall": 96.04
   },
   {
+   "team": "Marsam",
+   "affiliation": "University of Scholars",
+   "score": 92.8,
+   "unsafe_recall": 97.3,
+   "safe_recall": 95.5
+  },
+  {
    "team": "Team_Nit",
    "affiliation": "NITDA IT HUB (NITHUB-UNILAG)",
    "score": 92.66,
@@ -126,13 +133,6 @@
    "score": 92.12,
    "unsafe_recall": 96.94,
    "safe_recall": 95.18
-  },
-  {
-   "team": "Marsam",
-   "affiliation": "University of Scholars",
-   "score": 91.96,
-   "unsafe_recall": 96.54,
-   "safe_recall": 95.42
   },
   {
    "team": "daydayup",
@@ -175,6 +175,13 @@
    "score": 89.56,
    "unsafe_recall": 96.58,
    "safe_recall": 92.98
+  },
+  {
+   "team": "Hypertuner",
+   "affiliation": "IUBAT - International University of Business Agriculture and Technology",
+   "score": 89.14,
+   "unsafe_recall": 94.1,
+   "safe_recall": 95.04
   },
   {
    "team": "RaRa_IUBAT",
