@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T02:28:14+00:00",
+ "updated": "2026-12-01T02:53:41+00:00",
  "dev": [
   {
    "team": "X",
@@ -294,6 +294,13 @@
    "score": 72.88,
    "unsafe_recall": 80.0,
    "safe_recall": 92.88
+  },
+  {
+   "team": "Team",
+   "affiliation": "Independent",
+   "score": 71.02,
+   "unsafe_recall": 90.0,
+   "safe_recall": 81.02
   },
   {
    "team": "BabySign",
