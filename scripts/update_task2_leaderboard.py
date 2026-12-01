@@ -29,6 +29,9 @@ API = "https://www.codabench.org/api/phases/{}/get_leaderboard/?page_size=all"  
 PHASES = {"dev": 31150, "test": 31151}
 KEYS = ("score", "unsafe_recall", "safe_recall")    # Safety Score (the ranking), R_U, R_S
 ORGANIZERS = {"raihan_nishad"}                      # our own CodaBench accounts: never shown on the site boards
+# Second accounts of teams that submitted from two accounts (decided 2026-11-30; the teams were warned).
+# CodaBench's Force_Last leaderboard cannot be edited, so these rows are hidden on the site only.
+HIDDEN = {"krustykrab"}
 
 
 class BotCheck(Exception):
@@ -66,7 +69,7 @@ def fetch(phase_id):
 def entries(submissions):
     out = []
     for s in submissions:
-        if s.get("owner") in ORGANIZERS:
+        if s.get("owner") in ORGANIZERS or s.get("owner") in HIDDEN:
             continue
         scores = {x.get("column_key"): float(x["score"]) for x in s.get("scores", []) if x.get("column_key") in KEYS}
         if any(k not in scores for k in KEYS):

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T02:06:06+00:00",
+ "updated": "2026-12-01T02:28:14+00:00",
  "dev": [
   {
    "team": "X",
@@ -49,13 +49,6 @@
    "score": 95.4,
    "unsafe_recall": 98.18,
    "safe_recall": 97.22
-  },
-  {
-   "team": "NPGL",
-   "affiliation": "University of Information Technology, VNU-HCM",
-   "score": 95.28,
-   "unsafe_recall": 98.56,
-   "safe_recall": 96.72
   },
   {
    "team": "team-halmstad",
