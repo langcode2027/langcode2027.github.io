@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T18:36:09+00:00",
+ "updated": "2026-12-01T02:06:06+00:00",
  "dev": [
   {
    "team": "Linguistic Slayers",
@@ -67,6 +67,11 @@
    "score": 69.6
   },
   {
+   "team": "LangFusion_NAM",
+   "affiliation": "IUBAT",
+   "score": 68.6
+  },
+  {
    "team": "quantum_quest",
    "affiliation": "University Of Asia Pacific",
    "score": 60.0
@@ -99,11 +104,6 @@
   {
    "team": "ocdokc",
    "affiliation": "dmlcdsd",
-   "score": 0.0
-  },
-  {
-   "team": "LangFusion_NAM",
-   "affiliation": "IUBAT",
    "score": 0.0
   }
  ],

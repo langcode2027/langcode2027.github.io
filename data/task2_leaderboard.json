@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T18:36:09+00:00",
+ "updated": "2026-12-01T02:06:06+00:00",
  "dev": [
   {
    "team": "X",
@@ -217,6 +217,13 @@
    "score": 87.02,
    "unsafe_recall": 95.1,
    "safe_recall": 91.92
+  },
+  {
+   "team": "ctree4113",
+   "affiliation": "Carnegie Mellon University",
+   "score": 86.22,
+   "unsafe_recall": 95.36,
+   "safe_recall": 90.86
   },
   {
    "team": "FAGJ",
