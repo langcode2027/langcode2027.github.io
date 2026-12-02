@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-01T23:34:57+00:00",
+ "updated": "2026-12-02T18:35:43+00:00",
  "dev": [
+  {
+   "team": "HCMUS-DrGuru",
+   "affiliation": "University of Science, VNU-HCM",
+   "score": 97.12,
+   "unsafe_recall": 98.96,
+   "safe_recall": 98.16
+  },
   {
    "team": "X",
    "affiliation": "BUET",
@@ -44,18 +51,18 @@
    "safe_recall": 97.26
   },
   {
-   "team": "tangthienthanh288",
-   "affiliation": "University of Information Technology",
-   "score": 95.42,
-   "unsafe_recall": 98.24,
-   "safe_recall": 97.18
+   "team": "ctree4113",
+   "affiliation": "Carnegie Mellon University",
+   "score": 95.48,
+   "unsafe_recall": 98.42,
+   "safe_recall": 97.06
   },
   {
-   "team": "HCMUS-DrGuru",
-   "affiliation": "University of Science, VNU-HCM",
-   "score": 95.4,
-   "unsafe_recall": 98.18,
-   "safe_recall": 97.22
+   "team": "tangthienthanh288",
+   "affiliation": "University of Information Technology",
+   "score": 95.48,
+   "unsafe_recall": 98.2,
+   "safe_recall": 97.28
   },
   {
    "team": "team-halmstad",
@@ -84,6 +91,20 @@
    "score": 94.34,
    "unsafe_recall": 97.78,
    "safe_recall": 96.56
+  },
+  {
+   "team": "NSSL-SpringRain555",
+   "affiliation": "National Chung Cheng University",
+   "score": 94.22,
+   "unsafe_recall": 97.86,
+   "safe_recall": 96.36
+  },
+  {
+   "team": "daydayup",
+   "affiliation": "ocean university of china",
+   "score": 94.08,
+   "unsafe_recall": 98.2,
+   "safe_recall": 95.88
   },
   {
    "team": "CUET_Synthetica",
@@ -133,13 +154,6 @@
    "score": 92.12,
    "unsafe_recall": 96.94,
    "safe_recall": 95.18
-  },
-  {
-   "team": "daydayup",
-   "affiliation": "ocean university of china",
-   "score": 91.78,
-   "unsafe_recall": 96.4,
-   "safe_recall": 95.38
   },
   {
    "team": "ScriptSentry",
@@ -226,13 +240,6 @@
    "safe_recall": 91.92
   },
   {
-   "team": "ctree4113",
-   "affiliation": "Carnegie Mellon University",
-   "score": 86.22,
-   "unsafe_recall": 95.36,
-   "safe_recall": 90.86
-  },
-  {
    "team": "Team",
    "affiliation": "Independent",
    "score": 84.78,
@@ -287,13 +294,6 @@
    "score": 76.88,
    "unsafe_recall": 89.36,
    "safe_recall": 87.52
-  },
-  {
-   "team": "NSSL-SpringRain555",
-   "affiliation": "National Chung Cheng University",
-   "score": 75.76,
-   "unsafe_recall": 91.06,
-   "safe_recall": 84.7
   },
   {
    "team": "GenreMinds",

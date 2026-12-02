@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T23:21:39+00:00",
+ "updated": "2026-12-02T18:35:43+00:00",
  "dev": [
   {
    "team": "Linguistic Slayers",
@@ -12,9 +12,9 @@
    "score": 99.0
   },
   {
-   "team": "Team M2B",
-   "affiliation": "Brac University",
-   "score": 99.0
+   "team": "Hypertuner",
+   "affiliation": "IUBAT - International University of Business Agriculture and Technology",
+   "score": 98.0
   },
   {
    "team": "A",
@@ -24,7 +24,7 @@
   {
    "team": "RaRa_IUBAT",
    "affiliation": "International University of Business Agriculture and Technology (IUBAT)",
-   "score": 97.2
+   "score": 97.0
   },
   {
    "team": "StrongWomen",
@@ -37,14 +37,14 @@
    "score": 96.4
   },
   {
+   "team": "SAA",
+   "affiliation": "BRAC University",
+   "score": 96.0
+  },
+  {
    "team": "Solace",
    "affiliation": "BUET",
    "score": 94.6
-  },
-  {
-   "team": "SAA",
-   "affiliation": "BRAC University",
-   "score": 93.6
   },
   {
    "team": "Semantix",
@@ -57,9 +57,9 @@
    "score": 93.2
   },
   {
-   "team": "Hypertuner",
-   "affiliation": "IUBAT - International University of Business Agriculture and Technology",
-   "score": 78.6
+   "team": "Team M2B",
+   "affiliation": "Brac University",
+   "score": 85.8
   },
   {
    "team": "SOLID",
