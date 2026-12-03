@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-02T18:35:43+00:00",
+ "updated": "2026-12-03T04:43:08+00:00",
  "dev": [
   {
    "team": "HCMUS-DrGuru",
    "affiliation": "University of Science, VNU-HCM",
-   "score": 97.12,
-   "unsafe_recall": 98.96,
-   "safe_recall": 98.16
+   "score": 97.66,
+   "unsafe_recall": 99.26,
+   "safe_recall": 98.4
   },
   {
    "team": "X",
@@ -21,6 +21,20 @@
    "score": 96.78,
    "unsafe_recall": 98.98,
    "safe_recall": 97.8
+  },
+  {
+   "team": "ctree4113",
+   "affiliation": "Carnegie Mellon University",
+   "score": 96.38,
+   "unsafe_recall": 98.78,
+   "safe_recall": 97.6
+  },
+  {
+   "team": "NSSL-SpringRain555",
+   "affiliation": "National Chung Cheng University",
+   "score": 96.18,
+   "unsafe_recall": 98.7,
+   "safe_recall": 97.48
   },
   {
    "team": "Wings of Freedom",
@@ -51,13 +65,6 @@
    "safe_recall": 97.26
   },
   {
-   "team": "ctree4113",
-   "affiliation": "Carnegie Mellon University",
-   "score": 95.48,
-   "unsafe_recall": 98.42,
-   "safe_recall": 97.06
-  },
-  {
    "team": "tangthienthanh288",
    "affiliation": "University of Information Technology",
    "score": 95.48,
@@ -74,9 +81,16 @@
   {
    "team": "SAA",
    "affiliation": "BRAC University",
-   "score": 94.6,
-   "unsafe_recall": 97.7,
-   "safe_recall": 96.9
+   "score": 94.72,
+   "unsafe_recall": 97.86,
+   "safe_recall": 96.86
+  },
+  {
+   "team": "daydayup",
+   "affiliation": "Ocean University Of China",
+   "score": 94.36,
+   "unsafe_recall": 98.22,
+   "safe_recall": 96.14
   },
   {
    "team": "UIT_Remontada",
@@ -91,20 +105,6 @@
    "score": 94.34,
    "unsafe_recall": 97.78,
    "safe_recall": 96.56
-  },
-  {
-   "team": "NSSL-SpringRain555",
-   "affiliation": "National Chung Cheng University",
-   "score": 94.22,
-   "unsafe_recall": 97.86,
-   "safe_recall": 96.36
-  },
-  {
-   "team": "daydayup",
-   "affiliation": "ocean university of china",
-   "score": 94.08,
-   "unsafe_recall": 98.2,
-   "safe_recall": 95.88
   },
   {
    "team": "CUET_Synthetica",
