@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T18:35:54+00:00",
+ "updated": "2026-12-04T05:47:25+00:00",
  "dev": [
   {
    "team": "HCMUS-DrGuru",
@@ -86,13 +86,6 @@
    "safe_recall": 96.86
   },
   {
-   "team": "UIT_Remontada",
-   "affiliation": "University of Information Technology, VNU-HCM",
-   "score": 94.36,
-   "unsafe_recall": 97.74,
-   "safe_recall": 96.62
-  },
-  {
    "team": "hh-coder",
    "affiliation": "Halmstad University",
    "score": 94.34,
@@ -105,6 +98,13 @@
    "score": 94.3,
    "unsafe_recall": 97.8,
    "safe_recall": 96.5
+  },
+  {
+   "team": "UIT_Remontada",
+   "affiliation": "University of Information Technology, VNU-HCM",
+   "score": 94.16,
+   "unsafe_recall": 97.14,
+   "safe_recall": 97.02
   },
   {
    "team": "CUET_Synthetica",
@@ -240,11 +240,11 @@
    "safe_recall": 91.92
   },
   {
-   "team": "Petru Craciun",
+   "team": "Petru",
    "affiliation": "NAISI",
-   "score": 85.58,
-   "unsafe_recall": 94.7,
-   "safe_recall": 90.88
+   "score": 86.48,
+   "unsafe_recall": 95.78,
+   "safe_recall": 90.7
   },
   {
    "team": "Team",
