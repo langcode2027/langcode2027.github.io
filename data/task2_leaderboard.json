@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T05:47:25+00:00",
+ "updated": "2026-12-04T18:35:59+00:00",
  "dev": [
   {
    "team": "HCMUS-DrGuru",
@@ -30,6 +30,13 @@
    "safe_recall": 97.6
   },
   {
+   "team": "NPGL",
+   "affiliation": "University of Information Technology, VNU-HCM",
+   "score": 96.26,
+   "unsafe_recall": 98.68,
+   "safe_recall": 97.58
+  },
+  {
    "team": "NSSL-SpringRain555",
    "affiliation": "National Chung Cheng University",
    "score": 96.18,
@@ -56,13 +63,6 @@
    "score": 95.94,
    "unsafe_recall": 98.68,
    "safe_recall": 97.26
-  },
-  {
-   "team": "NPGL",
-   "affiliation": "University of Information Technology, VNU-HCM",
-   "score": 95.92,
-   "unsafe_recall": 98.48,
-   "safe_recall": 97.44
   },
   {
    "team": "tangthienthanh288",
@@ -95,9 +95,9 @@
   {
    "team": "daydayup",
    "affiliation": "Ocean University Of China",
-   "score": 94.3,
-   "unsafe_recall": 97.8,
-   "safe_recall": 96.5
+   "score": 94.26,
+   "unsafe_recall": 98.08,
+   "safe_recall": 96.18
   },
   {
    "team": "UIT_Remontada",
@@ -170,6 +170,13 @@
    "safe_recall": 94.02
   },
   {
+   "team": "StrongWomen",
+   "affiliation": "University of Information Technology, VNU-HCM",
+   "score": 90.48,
+   "unsafe_recall": 96.1,
+   "safe_recall": 94.38
+  },
+  {
    "team": "FAGJ",
    "affiliation": "DUT",
    "score": 90.38,
@@ -224,13 +231,6 @@
    "score": 87.66,
    "unsafe_recall": 95.22,
    "safe_recall": 92.44
-  },
-  {
-   "team": "StrongWomen",
-   "affiliation": "University of Information Technology, VNU-HCM",
-   "score": 87.04,
-   "unsafe_recall": 94.2,
-   "safe_recall": 92.84
   },
   {
    "team": "Smile Labs",
