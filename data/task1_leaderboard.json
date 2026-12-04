@@ -1,6 +1,11 @@
 {
- "updated": "2026-12-03T18:35:54+00:00",
+ "updated": "2026-12-04T05:40:19+00:00",
  "dev": [
+  {
+   "team": "SOLID",
+   "affiliation": "IUBAT - International University of Business Agriculture and Technology",
+   "score": 99.8
+  },
   {
    "team": "Linguistic Slayers",
    "affiliation": "Osmania University, Thomson Reuters",
@@ -17,11 +22,6 @@
    "score": 98.0
   },
   {
-   "team": "SOLID",
-   "affiliation": "IUBAT - International University of Business Agriculture and Technology",
-   "score": 97.4
-  },
-  {
    "team": "A",
    "affiliation": "Team001",
    "score": 97.4
@@ -29,7 +29,7 @@
   {
    "team": "RaRa_IUBAT",
    "affiliation": "International University of Business Agriculture and Technology (IUBAT)",
-   "score": 97.0
+   "score": 96.8
   },
   {
    "team": "Triptych",
