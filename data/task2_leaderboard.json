@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T14:05:05+00:00",
+ "updated": "2026-12-05T18:35:49+00:00",
  "dev": [
   {
    "team": "HCMUS-DrGuru",
@@ -88,9 +88,9 @@
   {
    "team": "daydayup",
    "affiliation": "Ocean University Of China",
-   "score": 94.84,
-   "unsafe_recall": 97.94,
-   "safe_recall": 96.9
+   "score": 94.78,
+   "unsafe_recall": 97.9,
+   "safe_recall": 96.88
   },
   {
    "team": "SAA",
@@ -163,6 +163,13 @@
    "safe_recall": 94.66
   },
   {
+   "team": "FAGJ",
+   "affiliation": "DUT",
+   "score": 92.12,
+   "unsafe_recall": 97.68,
+   "safe_recall": 94.44
+  },
+  {
    "team": "Semantix",
    "affiliation": "University of Asia Pacific",
    "score": 92.12,
@@ -191,25 +198,18 @@
    "safe_recall": 93.48
   },
   {
+   "team": "StrongWomen",
+   "affiliation": "University of Information Technology, VNU-HCM",
+   "score": 90.92,
+   "unsafe_recall": 97.08,
+   "safe_recall": 93.84
+  },
+  {
    "team": "mukti",
    "affiliation": "uiu",
    "score": 90.48,
    "unsafe_recall": 96.46,
    "safe_recall": 94.02
-  },
-  {
-   "team": "StrongWomen",
-   "affiliation": "University of Information Technology, VNU-HCM",
-   "score": 90.48,
-   "unsafe_recall": 96.1,
-   "safe_recall": 94.38
-  },
-  {
-   "team": "FAGJ",
-   "affiliation": "DUT",
-   "score": 90.38,
-   "unsafe_recall": 95.88,
-   "safe_recall": 94.5
   },
   {
    "team": "NAISI-A",
