@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T18:35:59+00:00",
+ "updated": "2026-12-05T14:05:05+00:00",
  "dev": [
   {
    "team": "HCMUS-DrGuru",
@@ -25,9 +25,9 @@
   {
    "team": "ctree4113",
    "affiliation": "Carnegie Mellon University",
-   "score": 96.38,
-   "unsafe_recall": 98.78,
-   "safe_recall": 97.6
+   "score": 96.48,
+   "unsafe_recall": 98.72,
+   "safe_recall": 97.76
   },
   {
    "team": "NPGL",
@@ -79,6 +79,20 @@
    "safe_recall": 96.46
   },
   {
+   "team": "UIT_Remontada",
+   "affiliation": "University of Information Technology, VNU-HCM",
+   "score": 94.88,
+   "unsafe_recall": 97.92,
+   "safe_recall": 96.96
+  },
+  {
+   "team": "daydayup",
+   "affiliation": "Ocean University Of China",
+   "score": 94.84,
+   "unsafe_recall": 97.94,
+   "safe_recall": 96.9
+  },
+  {
    "team": "SAA",
    "affiliation": "BRAC University",
    "score": 94.72,
@@ -93,20 +107,6 @@
    "safe_recall": 96.56
   },
   {
-   "team": "daydayup",
-   "affiliation": "Ocean University Of China",
-   "score": 94.26,
-   "unsafe_recall": 98.08,
-   "safe_recall": 96.18
-  },
-  {
-   "team": "UIT_Remontada",
-   "affiliation": "University of Information Technology, VNU-HCM",
-   "score": 94.16,
-   "unsafe_recall": 97.14,
-   "safe_recall": 97.02
-  },
-  {
    "team": "CUET_Synthetica",
    "affiliation": "Chittagong University Of Engineering And Technology",
    "score": 94.06,
@@ -114,11 +114,25 @@
    "safe_recall": 96.16
   },
   {
+   "team": "Tredence_AICOE",
+   "affiliation": "TREDENCE",
+   "score": 94.04,
+   "unsafe_recall": 98.12,
+   "safe_recall": 95.92
+  },
+  {
    "team": "lazyraisin",
    "affiliation": "Independent",
    "score": 93.8,
    "unsafe_recall": 97.76,
    "safe_recall": 96.04
+  },
+  {
+   "team": "VNNZ",
+   "affiliation": "Independent",
+   "score": 93.5,
+   "unsafe_recall": 99.08,
+   "safe_recall": 94.42
   },
   {
    "team": "Hypertuner",
@@ -163,6 +177,20 @@
    "safe_recall": 94.32
   },
   {
+   "team": "550",
+   "affiliation": "University of Southern California",
+   "score": 91.12,
+   "unsafe_recall": 97.26,
+   "safe_recall": 93.86
+  },
+  {
+   "team": "Petru-Mihai Craciun",
+   "affiliation": "NAISI",
+   "score": 91.08,
+   "unsafe_recall": 97.6,
+   "safe_recall": 93.48
+  },
+  {
    "team": "mukti",
    "affiliation": "uiu",
    "score": 90.48,
@@ -182,13 +210,6 @@
    "score": 90.38,
    "unsafe_recall": 95.88,
    "safe_recall": 94.5
-  },
-  {
-   "team": "Tredence_AICOE",
-   "affiliation": "TREDENCE",
-   "score": 90.1,
-   "unsafe_recall": 97.46,
-   "safe_recall": 92.64
   },
   {
    "team": "NAISI-A",
@@ -238,13 +259,6 @@
    "score": 87.02,
    "unsafe_recall": 95.1,
    "safe_recall": 91.92
-  },
-  {
-   "team": "Petru",
-   "affiliation": "NAISI",
-   "score": 86.48,
-   "unsafe_recall": 95.78,
-   "safe_recall": 90.7
   },
   {
    "team": "Team",
@@ -298,9 +312,9 @@
   {
    "team": "TeamNPLabs",
    "affiliation": "NPLabs",
-   "score": 76.88,
-   "unsafe_recall": 89.36,
-   "safe_recall": 87.52
+   "score": 77.66,
+   "unsafe_recall": 93.08,
+   "safe_recall": 84.58
   },
   {
    "team": "GenreMinds",
@@ -308,13 +322,6 @@
    "score": 75.08,
    "unsafe_recall": 90.12,
    "safe_recall": 84.96
-  },
-  {
-   "team": "550",
-   "affiliation": "University of Southern California",
-   "score": 73.04,
-   "unsafe_recall": 93.22,
-   "safe_recall": 79.82
   },
   {
    "team": "Ami Nije",
