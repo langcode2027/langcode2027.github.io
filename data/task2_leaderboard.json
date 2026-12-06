@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T18:35:49+00:00",
+ "updated": "2026-12-06T14:14:46+00:00",
  "dev": [
   {
    "team": "HCMUS-DrGuru",
@@ -25,9 +25,9 @@
   {
    "team": "ctree4113",
    "affiliation": "Carnegie Mellon University",
-   "score": 96.48,
-   "unsafe_recall": 98.72,
-   "safe_recall": 97.76
+   "score": 96.46,
+   "unsafe_recall": 98.62,
+   "safe_recall": 97.84
   },
   {
    "team": "NPGL",
@@ -79,13 +79,6 @@
    "safe_recall": 96.46
   },
   {
-   "team": "UIT_Remontada",
-   "affiliation": "University of Information Technology, VNU-HCM",
-   "score": 94.88,
-   "unsafe_recall": 97.92,
-   "safe_recall": 96.96
-  },
-  {
    "team": "daydayup",
    "affiliation": "Ocean University Of China",
    "score": 94.78,
@@ -98,6 +91,20 @@
    "score": 94.72,
    "unsafe_recall": 97.86,
    "safe_recall": 96.86
+  },
+  {
+   "team": "UIT_Remontada",
+   "affiliation": "University of Information Technology, VNU-HCM",
+   "score": 94.52,
+   "unsafe_recall": 97.98,
+   "safe_recall": 96.54
+  },
+  {
+   "team": "FAGJ",
+   "affiliation": "DUT",
+   "score": 94.36,
+   "unsafe_recall": 98.02,
+   "safe_recall": 96.34
   },
   {
    "team": "hh-coder",
@@ -161,13 +168,6 @@
    "score": 92.18,
    "unsafe_recall": 97.52,
    "safe_recall": 94.66
-  },
-  {
-   "team": "FAGJ",
-   "affiliation": "DUT",
-   "score": 92.12,
-   "unsafe_recall": 97.68,
-   "safe_recall": 94.44
   },
   {
    "team": "Semantix",
@@ -240,6 +240,13 @@
    "safe_recall": 92.5
   },
   {
+   "team": "SZH Lab",
+   "affiliation": "zehansun@gmail.com",
+   "score": 87.86,
+   "unsafe_recall": 95.1,
+   "safe_recall": 92.76
+  },
+  {
    "team": "Guard",
    "affiliation": "University of Georgia",
    "score": 87.78,
@@ -294,6 +301,13 @@
    "score": 81.88,
    "unsafe_recall": 93.54,
    "safe_recall": 88.34
+  },
+  {
+   "team": "Suraj Ranganath",
+   "affiliation": "UC San Diego",
+   "score": 81.44,
+   "unsafe_recall": 90.1,
+   "safe_recall": 91.34
   },
   {
    "team": "Team Albatross",
