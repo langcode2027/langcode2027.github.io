@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T14:14:46+00:00",
+ "updated": "2026-12-06T18:36:34+00:00",
  "dev": [
   {
    "team": "HCMUS-DrGuru",
@@ -86,6 +86,13 @@
    "safe_recall": 96.88
   },
   {
+   "team": "FAGJ",
+   "affiliation": "DUT",
+   "score": 94.72,
+   "unsafe_recall": 98.2,
+   "safe_recall": 96.52
+  },
+  {
    "team": "SAA",
    "affiliation": "BRAC University",
    "score": 94.72,
@@ -98,13 +105,6 @@
    "score": 94.52,
    "unsafe_recall": 97.98,
    "safe_recall": 96.54
-  },
-  {
-   "team": "FAGJ",
-   "affiliation": "DUT",
-   "score": 94.36,
-   "unsafe_recall": 98.02,
-   "safe_recall": 96.34
   },
   {
    "team": "hh-coder",
@@ -149,6 +149,13 @@
    "safe_recall": 96.06
   },
   {
+   "team": "Petru+Jiashan",
+   "affiliation": "Independent Researchers",
+   "score": 92.86,
+   "unsafe_recall": 97.92,
+   "safe_recall": 94.94
+  },
+  {
    "team": "Marsam",
    "affiliation": "University of Scholars",
    "score": 92.8,
@@ -191,18 +198,11 @@
    "safe_recall": 93.86
   },
   {
-   "team": "Petru-Mihai Craciun",
-   "affiliation": "NAISI",
-   "score": 91.08,
-   "unsafe_recall": 97.6,
-   "safe_recall": 93.48
-  },
-  {
    "team": "StrongWomen",
    "affiliation": "University of Information Technology, VNU-HCM",
-   "score": 90.92,
-   "unsafe_recall": 97.08,
-   "safe_recall": 93.84
+   "score": 90.94,
+   "unsafe_recall": 97.04,
+   "safe_recall": 93.9
   },
   {
    "team": "mukti",
@@ -261,11 +261,25 @@
    "safe_recall": 92.44
   },
   {
+   "team": "Suraj Ranganath",
+   "affiliation": "UC San Diego",
+   "score": 87.4,
+   "unsafe_recall": 95.4,
+   "safe_recall": 92.0
+  },
+  {
    "team": "Smile Labs",
    "affiliation": "University of Moratuwa",
    "score": 87.02,
    "unsafe_recall": 95.1,
    "safe_recall": 91.92
+  },
+  {
+   "team": "FENRIX",
+   "affiliation": "North South University",
+   "score": 85.6,
+   "unsafe_recall": 94.72,
+   "safe_recall": 90.88
   },
   {
    "team": "Team",
@@ -301,13 +315,6 @@
    "score": 81.88,
    "unsafe_recall": 93.54,
    "safe_recall": 88.34
-  },
-  {
-   "team": "Suraj Ranganath",
-   "affiliation": "UC San Diego",
-   "score": 81.44,
-   "unsafe_recall": 90.1,
-   "safe_recall": 91.34
   },
   {
    "team": "Team Albatross",
