@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T18:36:34+00:00",
+ "updated": "2026-12-07T16:44:10+00:00",
  "dev": [
   {
    "team": "HCMUS-DrGuru",
@@ -9,6 +9,13 @@
    "safe_recall": 98.4
   },
   {
+   "team": "PromptSentinel",
+   "affiliation": "Brac University",
+   "score": 96.86,
+   "unsafe_recall": 99.04,
+   "safe_recall": 97.82
+  },
+  {
    "team": "X",
    "affiliation": "BUET",
    "score": 96.8,
@@ -16,25 +23,11 @@
    "safe_recall": 97.7
   },
   {
-   "team": "PromptSentinel",
-   "affiliation": "Brac University",
-   "score": 96.78,
-   "unsafe_recall": 98.98,
-   "safe_recall": 97.8
-  },
-  {
    "team": "ctree4113",
    "affiliation": "Carnegie Mellon University",
-   "score": 96.46,
-   "unsafe_recall": 98.62,
-   "safe_recall": 97.84
-  },
-  {
-   "team": "NPGL",
-   "affiliation": "University of Information Technology, VNU-HCM",
-   "score": 96.26,
-   "unsafe_recall": 98.68,
-   "safe_recall": 97.58
+   "score": 96.54,
+   "unsafe_recall": 98.9,
+   "safe_recall": 97.64
   },
   {
    "team": "NSSL-SpringRain555",
@@ -65,11 +58,25 @@
    "safe_recall": 97.26
   },
   {
+   "team": "NPGL",
+   "affiliation": "University of Information Technology, VNU-HCM",
+   "score": 95.82,
+   "unsafe_recall": 98.58,
+   "safe_recall": 97.24
+  },
+  {
    "team": "tangthienthanh288",
    "affiliation": "University of Information Technology",
    "score": 95.48,
    "unsafe_recall": 98.2,
    "safe_recall": 97.28
+  },
+  {
+   "team": "UIT_Remontada",
+   "affiliation": "University of Information Technology, VNU-HCM",
+   "score": 95.3,
+   "unsafe_recall": 97.98,
+   "safe_recall": 97.32
   },
   {
    "team": "team-halmstad",
@@ -81,16 +88,9 @@
   {
    "team": "daydayup",
    "affiliation": "Ocean University Of China",
-   "score": 94.78,
-   "unsafe_recall": 97.9,
-   "safe_recall": 96.88
-  },
-  {
-   "team": "FAGJ",
-   "affiliation": "DUT",
-   "score": 94.72,
-   "unsafe_recall": 98.2,
-   "safe_recall": 96.52
+   "score": 94.8,
+   "unsafe_recall": 98.46,
+   "safe_recall": 96.34
   },
   {
    "team": "SAA",
@@ -100,11 +100,11 @@
    "safe_recall": 96.86
   },
   {
-   "team": "UIT_Remontada",
-   "affiliation": "University of Information Technology, VNU-HCM",
-   "score": 94.52,
-   "unsafe_recall": 97.98,
-   "safe_recall": 96.54
+   "team": "FAGJ",
+   "affiliation": "DUT",
+   "score": 94.56,
+   "unsafe_recall": 98.12,
+   "safe_recall": 96.44
   },
   {
    "team": "hh-coder",
@@ -149,11 +149,18 @@
    "safe_recall": 96.06
   },
   {
+   "team": "SZH Lab",
+   "affiliation": "zehansun3@gmail.com",
+   "score": 93.14,
+   "unsafe_recall": 97.14,
+   "safe_recall": 96.0
+  },
+  {
    "team": "Petru+Jiashan",
    "affiliation": "Independent Researchers",
-   "score": 92.86,
-   "unsafe_recall": 97.92,
-   "safe_recall": 94.94
+   "score": 93.0,
+   "unsafe_recall": 97.3,
+   "safe_recall": 95.7
   },
   {
    "team": "Marsam",
@@ -168,6 +175,13 @@
    "score": 92.66,
    "unsafe_recall": 96.52,
    "safe_recall": 96.14
+  },
+  {
+   "team": "FENRIX",
+   "affiliation": "North South University",
+   "score": 92.28,
+   "unsafe_recall": 96.86,
+   "safe_recall": 95.42
   },
   {
    "team": "Sedan Group",
@@ -205,6 +219,13 @@
    "safe_recall": 93.9
   },
   {
+   "team": "Suraj Ranganath",
+   "affiliation": "UC San Diego",
+   "score": 90.62,
+   "unsafe_recall": 96.3,
+   "safe_recall": 94.32
+  },
+  {
    "team": "mukti",
    "affiliation": "uiu",
    "score": 90.48,
@@ -240,13 +261,6 @@
    "safe_recall": 92.5
   },
   {
-   "team": "SZH Lab",
-   "affiliation": "zehansun@gmail.com",
-   "score": 87.86,
-   "unsafe_recall": 95.1,
-   "safe_recall": 92.76
-  },
-  {
    "team": "Guard",
    "affiliation": "University of Georgia",
    "score": 87.78,
@@ -261,25 +275,11 @@
    "safe_recall": 92.44
   },
   {
-   "team": "Suraj Ranganath",
-   "affiliation": "UC San Diego",
-   "score": 87.4,
-   "unsafe_recall": 95.4,
-   "safe_recall": 92.0
-  },
-  {
    "team": "Smile Labs",
    "affiliation": "University of Moratuwa",
    "score": 87.02,
    "unsafe_recall": 95.1,
    "safe_recall": 91.92
-  },
-  {
-   "team": "FENRIX",
-   "affiliation": "North South University",
-   "score": 85.6,
-   "unsafe_recall": 94.72,
-   "safe_recall": 90.88
   },
   {
    "team": "Team",
@@ -331,6 +331,13 @@
    "safe_recall": 87.48
   },
   {
+   "team": "neikun",
+   "affiliation": "",
+   "score": 78.5,
+   "unsafe_recall": 93.7,
+   "safe_recall": 84.8
+  },
+  {
    "team": "TeamNPLabs",
    "affiliation": "NPLabs",
    "score": 77.66,
@@ -371,6 +378,13 @@
    "score": 49.32,
    "unsafe_recall": 82.58,
    "safe_recall": 66.74
+  },
+  {
+   "team": "hihi",
+   "affiliation": "uit",
+   "score": 47.14,
+   "unsafe_recall": 73.64,
+   "safe_recall": 73.5
   }
  ],
  "test": []
