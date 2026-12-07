@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T16:44:10+00:00",
+ "updated": "2026-12-07T18:36:23+00:00",
  "dev": [
   {
    "team": "HCMUS-DrGuru",
@@ -93,18 +93,18 @@
    "safe_recall": 96.34
   },
   {
+   "team": "FAGJ",
+   "affiliation": "DUT",
+   "score": 94.72,
+   "unsafe_recall": 98.2,
+   "safe_recall": 96.52
+  },
+  {
    "team": "SAA",
    "affiliation": "BRAC University",
    "score": 94.72,
    "unsafe_recall": 97.86,
    "safe_recall": 96.86
-  },
-  {
-   "team": "FAGJ",
-   "affiliation": "DUT",
-   "score": 94.56,
-   "unsafe_recall": 98.12,
-   "safe_recall": 96.44
   },
   {
    "team": "hh-coder",
@@ -343,6 +343,13 @@
    "score": 77.66,
    "unsafe_recall": 93.08,
    "safe_recall": 84.58
+  },
+  {
+   "team": "SalahLazz",
+   "affiliation": "Independent",
+   "score": 77.0,
+   "unsafe_recall": 90.62,
+   "safe_recall": 86.38
   },
   {
    "team": "GenreMinds",
