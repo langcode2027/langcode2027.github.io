@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T18:36:23+00:00",
+ "updated": "2026-12-08T16:07:06+00:00",
  "dev": [
   {
    "team": "ctree4113",
@@ -72,6 +72,11 @@
    "score": 76.6
   },
   {
+   "team": "quitran",
+   "affiliation": "University of Information Technology, VNU-HCM (UIT)",
+   "score": 76.2
+  },
+  {
    "team": "LangFusion_NAM",
    "affiliation": "IUBAT",
    "score": 68.6
@@ -95,11 +100,6 @@
    "team": "JFO",
    "affiliation": "University of Asia Pacific",
    "score": 7.4
-  },
-  {
-   "team": "quitran",
-   "affiliation": "University of Information Technology, VNU-HCM (UIT)",
-   "score": 5.6
   },
   {
    "team": "SAS",
