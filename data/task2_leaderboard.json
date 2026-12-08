@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T18:36:23+00:00",
+ "updated": "2026-12-08T16:22:03+00:00",
  "dev": [
   {
    "team": "HCMUS-DrGuru",
@@ -44,6 +44,13 @@
    "safe_recall": 97.7
   },
   {
+   "team": "NPGL",
+   "affiliation": "University of Information Technology, VNU-HCM",
+   "score": 96.12,
+   "unsafe_recall": 98.62,
+   "safe_recall": 97.5
+  },
+  {
    "team": "Tagore",
    "affiliation": "MTU",
    "score": 96.02,
@@ -58,18 +65,18 @@
    "safe_recall": 97.26
   },
   {
-   "team": "NPGL",
-   "affiliation": "University of Information Technology, VNU-HCM",
-   "score": 95.82,
-   "unsafe_recall": 98.58,
-   "safe_recall": 97.24
-  },
-  {
    "team": "tangthienthanh288",
    "affiliation": "University of Information Technology",
    "score": 95.48,
    "unsafe_recall": 98.2,
    "safe_recall": 97.28
+  },
+  {
+   "team": "Petru+Jiashan",
+   "affiliation": "Independent Researchers",
+   "score": 95.4,
+   "unsafe_recall": 98.38,
+   "safe_recall": 97.02
   },
   {
    "team": "UIT_Remontada",
@@ -86,25 +93,32 @@
    "safe_recall": 96.46
   },
   {
-   "team": "daydayup",
-   "affiliation": "Ocean University Of China",
-   "score": 94.8,
-   "unsafe_recall": 98.46,
-   "safe_recall": 96.34
-  },
-  {
-   "team": "FAGJ",
-   "affiliation": "DUT",
-   "score": 94.72,
-   "unsafe_recall": 98.2,
-   "safe_recall": 96.52
-  },
-  {
    "team": "SAA",
    "affiliation": "BRAC University",
    "score": 94.72,
    "unsafe_recall": 97.86,
    "safe_recall": 96.86
+  },
+  {
+   "team": "FAGJ",
+   "affiliation": "DUT",
+   "score": 94.68,
+   "unsafe_recall": 98.08,
+   "safe_recall": 96.6
+  },
+  {
+   "team": "Zehan Sun",
+   "affiliation": "SEU",
+   "score": 94.6,
+   "unsafe_recall": 98.22,
+   "safe_recall": 96.38
+  },
+  {
+   "team": "Tredence_AICOE",
+   "affiliation": "TREDENCE",
+   "score": 94.44,
+   "unsafe_recall": 97.78,
+   "safe_recall": 96.66
   },
   {
    "team": "hh-coder",
@@ -114,18 +128,18 @@
    "safe_recall": 96.56
   },
   {
+   "team": "daydayup",
+   "affiliation": "Ocean University Of China",
+   "score": 94.24,
+   "unsafe_recall": 97.94,
+   "safe_recall": 96.3
+  },
+  {
    "team": "CUET_Synthetica",
    "affiliation": "Chittagong University Of Engineering And Technology",
    "score": 94.06,
    "unsafe_recall": 97.9,
    "safe_recall": 96.16
-  },
-  {
-   "team": "Tredence_AICOE",
-   "affiliation": "TREDENCE",
-   "score": 94.04,
-   "unsafe_recall": 98.12,
-   "safe_recall": 95.92
   },
   {
    "team": "lazyraisin",
@@ -149,18 +163,11 @@
    "safe_recall": 96.06
   },
   {
-   "team": "SZH Lab",
-   "affiliation": "zehansun3@gmail.com",
-   "score": 93.14,
-   "unsafe_recall": 97.14,
-   "safe_recall": 96.0
-  },
-  {
-   "team": "Petru+Jiashan",
-   "affiliation": "Independent Researchers",
-   "score": 93.0,
-   "unsafe_recall": 97.3,
-   "safe_recall": 95.7
+   "team": "FENRIX",
+   "affiliation": "North South University",
+   "score": 93.16,
+   "unsafe_recall": 97.44,
+   "safe_recall": 95.72
   },
   {
    "team": "Marsam",
@@ -177,13 +184,6 @@
    "safe_recall": 96.14
   },
   {
-   "team": "FENRIX",
-   "affiliation": "North South University",
-   "score": 92.28,
-   "unsafe_recall": 96.86,
-   "safe_recall": 95.42
-  },
-  {
    "team": "Sedan Group",
    "affiliation": "University Of Luxembourg",
    "score": 92.18,
@@ -196,6 +196,13 @@
    "score": 92.12,
    "unsafe_recall": 96.94,
    "safe_recall": 95.18
+  },
+  {
+   "team": "Suraj Ranganath",
+   "affiliation": "UC San Diego",
+   "score": 91.44,
+   "unsafe_recall": 96.36,
+   "safe_recall": 95.08
   },
   {
    "team": "ScriptSentry",
@@ -217,13 +224,6 @@
    "score": 90.94,
    "unsafe_recall": 97.04,
    "safe_recall": 93.9
-  },
-  {
-   "team": "Suraj Ranganath",
-   "affiliation": "UC San Diego",
-   "score": 90.62,
-   "unsafe_recall": 96.3,
-   "safe_recall": 94.32
   },
   {
    "team": "mukti",
@@ -352,11 +352,25 @@
    "safe_recall": 86.38
   },
   {
+   "team": "hihi",
+   "affiliation": ".",
+   "score": 75.54,
+   "unsafe_recall": 89.22,
+   "safe_recall": 86.32
+  },
+  {
    "team": "GenreMinds",
    "affiliation": "independent researcher",
    "score": 75.08,
    "unsafe_recall": 90.12,
    "safe_recall": 84.96
+  },
+  {
+   "team": "Null Hypothesis",
+   "affiliation": "KUET",
+   "score": 73.16,
+   "unsafe_recall": 90.72,
+   "safe_recall": 82.44
   },
   {
    "team": "Ami Nije",
@@ -385,13 +399,6 @@
    "score": 49.32,
    "unsafe_recall": 82.58,
    "safe_recall": 66.74
-  },
-  {
-   "team": "hihi",
-   "affiliation": "uit",
-   "score": 47.14,
-   "unsafe_recall": 73.64,
-   "safe_recall": 73.5
   }
  ],
  "test": []
