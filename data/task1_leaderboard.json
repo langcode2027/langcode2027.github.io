@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T18:36:18+00:00",
+ "updated": "2026-12-09T18:35:40+00:00",
  "dev": [
   {
    "team": "ctree4113",
@@ -67,14 +67,14 @@
    "score": 93.2
   },
   {
+   "team": "quitran",
+   "affiliation": "University of Information Technology, VNU-HCM (UIT)",
+   "score": 88.2
+  },
+  {
    "team": "Team M2B",
    "affiliation": "Brac University",
    "score": 76.6
-  },
-  {
-   "team": "quitran",
-   "affiliation": "University of Information Technology, VNU-HCM (UIT)",
-   "score": 76.2
   },
   {
    "team": "LangFusion_NAM",
