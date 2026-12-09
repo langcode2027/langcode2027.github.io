@@ -296,7 +296,7 @@ def ticker(key, t):
         items.append(f'<span class="tk" data-date="{iso}"><b>{label}</b>{escape(title)}</span>')
     o = TASKS[t["other"]]
     items += [
-        '<span class="tk"><b>LangCode 2027</b>Co-located with NAACL 2027 · June 1–5, 2027 · San Francisco, California</span>',
+        '<span class="tk"><b>LangCode 2027</b>Co-located with <a href="https://2027.naacl.org/" target="_blank" rel="noopener">NAACL 2027</a> · June 1–5, 2027 · San Francisco, California</span>',
         f'<span class="tk"><b>Also</b><a href="{url(t["other"], "home")}">Shared Task {o["n"]}: {o["name"]}</a></span>',
         '<span class="tk" data-date="2027-02-05"><b>Feb 5, 2027</b>Regular workshop papers due. See the <a href="/#cfp">Call for Papers</a></span>',
     ]
@@ -383,7 +383,7 @@ def footer(t):
     <div class="footer-inner">
       <div class="footer-brand">
         {LOGO}
-        <p><strong>Shared Task {t["n"]}: {t["name"]}</strong> is part of <a href="/">LangCode 2027, the First Language and Code Workshop</a>, co-located with NAACL 2027 in San Francisco. {t["questions"]}</p>
+        <p><strong>Shared Task {t["n"]}: {t["name"]}</strong> is part of <a href="/">LangCode 2027, the First Language and Code Workshop</a>, co-located with <a href="https://2027.naacl.org/" target="_blank" rel="noopener">NAACL 2027</a> in San Francisco. {t["questions"]}</p>
       </div>
       <p class="footer-also">Also at LangCode 2027: <a href="{url(t["other"], "home")}">Task {o["n"]}: {o["name"]} →</a></p>
     </div>
