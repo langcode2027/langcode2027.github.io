@@ -261,6 +261,8 @@ p { margin: 0 0 1rem; }
 .sf-kicker { font-family: var(--font-head); font-weight: 700; letter-spacing: .08em; text-transform: uppercase; font-size: .9rem; margin-bottom: 4px; opacity: .9; }
 .sf-band h2 { font-size: clamp(2rem, 4.5vw, 3.2rem); font-weight: 800; margin-bottom: 8px; text-shadow: 0 2px 12px rgba(var(--band-rgb), .4); }
 .sf-band p { max-width: 38em; margin: 0; font-size: 1.05rem; text-shadow: 0 1px 6px rgba(var(--band-rgb), .5); }
+.sf-band a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.sf-band a:hover { opacity: .85; }
 
 /* Steps */
 .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 24px; }
