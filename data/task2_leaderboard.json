@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T18:44:57+00:00",
+ "updated": "2026-12-10T18:35:39+00:00",
  "dev": [
   {
    "team": "HCMUS-DrGuru",
@@ -25,9 +25,9 @@
   {
    "team": "ctree4113",
    "affiliation": "Carnegie Mellon University",
-   "score": 96.56,
-   "unsafe_recall": 98.86,
-   "safe_recall": 97.7
+   "score": 96.64,
+   "unsafe_recall": 98.88,
+   "safe_recall": 97.76
   },
   {
    "team": "NSSL-SpringRain555",
@@ -67,9 +67,16 @@
   {
    "team": "Petru+Jiashan",
    "affiliation": "Independent Researchers",
-   "score": 95.48,
-   "unsafe_recall": 98.34,
-   "safe_recall": 97.14
+   "score": 95.76,
+   "unsafe_recall": 98.48,
+   "safe_recall": 97.28
+  },
+  {
+   "team": "UIT_Remontada",
+   "affiliation": "University of Information Technology, VNU-HCM",
+   "score": 95.6,
+   "unsafe_recall": 98.42,
+   "safe_recall": 97.18
   },
   {
    "team": "tangthienthanh288",
@@ -77,13 +84,6 @@
    "score": 95.48,
    "unsafe_recall": 98.2,
    "safe_recall": 97.28
-  },
-  {
-   "team": "UIT_Remontada",
-   "affiliation": "University of Information Technology, VNU-HCM",
-   "score": 95.36,
-   "unsafe_recall": 98.26,
-   "safe_recall": 97.1
   },
   {
    "team": "Zehan Sun",
@@ -95,9 +95,16 @@
   {
    "team": "CUET_Synthetica",
    "affiliation": "Chittagong University Of Engineering And Technology",
-   "score": 94.94,
-   "unsafe_recall": 98.14,
-   "safe_recall": 96.8
+   "score": 95.06,
+   "unsafe_recall": 98.12,
+   "safe_recall": 96.94
+  },
+  {
+   "team": "Dinh Truong",
+   "affiliation": "HCM-UIT",
+   "score": 95.02,
+   "unsafe_recall": 98.06,
+   "safe_recall": 96.96
   },
   {
    "team": "team-halmstad",
@@ -149,18 +156,18 @@
    "safe_recall": 96.3
   },
   {
+   "team": "FENRIX",
+   "affiliation": "North South University",
+   "score": 94.18,
+   "unsafe_recall": 98.0,
+   "safe_recall": 96.18
+  },
+  {
    "team": "NAISI-A",
    "affiliation": "NAISI",
    "score": 94.18,
    "unsafe_recall": 97.52,
    "safe_recall": 96.66
-  },
-  {
-   "team": "FENRIX",
-   "affiliation": "North South University",
-   "score": 94.08,
-   "unsafe_recall": 98.14,
-   "safe_recall": 95.94
   },
   {
    "team": "StrongWomen",
@@ -303,6 +310,13 @@
    "safe_recall": 90.66
   },
   {
+   "team": "Null Hypothesis",
+   "affiliation": "KUET",
+   "score": 83.44,
+   "unsafe_recall": 95.32,
+   "safe_recall": 88.12
+  },
+  {
    "team": "HexDefend-AI",
    "affiliation": "Türkiye",
    "score": 83.0,
@@ -324,11 +338,18 @@
    "safe_recall": 88.34
   },
   {
-   "team": ".",
-   "affiliation": ".",
-   "score": 80.9,
-   "unsafe_recall": 94.78,
-   "safe_recall": 86.12
+   "team": "TeamNPLabs",
+   "affiliation": "NPLabs",
+   "score": 81.74,
+   "unsafe_recall": 95.94,
+   "safe_recall": 85.8
+  },
+  {
+   "team": "hihi",
+   "affiliation": "uit",
+   "score": 80.34,
+   "unsafe_recall": 98.46,
+   "safe_recall": 81.88
   },
   {
    "team": "Team Albatross",
@@ -350,13 +371,6 @@
    "score": 78.5,
    "unsafe_recall": 93.7,
    "safe_recall": 84.8
-  },
-  {
-   "team": "TeamNPLabs",
-   "affiliation": "NPLabs",
-   "score": 77.66,
-   "unsafe_recall": 93.08,
-   "safe_recall": 84.58
   },
   {
    "team": "SalahLazz",
@@ -399,13 +413,6 @@
    "score": 49.32,
    "unsafe_recall": 82.58,
    "safe_recall": 66.74
-  },
-  {
-   "team": "Null Hypothesis",
-   "affiliation": "KUET",
-   "score": 0.0,
-   "unsafe_recall": 100.0,
-   "safe_recall": 0.0
   }
  ],
  "test": []
