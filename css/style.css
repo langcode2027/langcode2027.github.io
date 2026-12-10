@@ -1361,7 +1361,7 @@ header.hero.has-photo.mini { padding: 2.6rem 0 2.2rem; }
 header.hero.has-photo .hero-photo { left: 0; filter: none; }
 header.hero.has-photo .hero-photo::after {
   background:
-    linear-gradient(90deg, rgba(0, 0, 0, .62) 0%, rgba(0, 0, 0, .44) 45%, rgba(0, 0, 0, .1) 75%, rgba(0, 0, 0, 0) 100%),
+    linear-gradient(90deg, rgba(0, 0, 0, .64) 0%, rgba(0, 0, 0, .52) 40%, rgba(0, 0, 0, .32) 58%, rgba(0, 0, 0, .08) 80%, rgba(0, 0, 0, 0) 100%),
     linear-gradient(180deg, rgba(0, 0, 0, .04) 0%, rgba(0, 0, 0, .26) 100%);
 }
 header.hero.has-photo.home .hero-main { max-width: 38rem; }
