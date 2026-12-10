@@ -232,6 +232,14 @@ def task_dates(t):
     return first + [d for d in DATES if d[3] != "dev"]
 
 
+NAACL_LINK = '<a href="https://2027.naacl.org/" target="_blank" rel="noopener">NAACL 2027</a>'
+
+
+def rich(text):
+    """Escape a date title, then link the conference name."""
+    return escape(text).replace("NAACL 2027", NAACL_LINK)
+
+
 def dates_card(t):
     groups = []
     dates = task_dates(t)
@@ -240,7 +248,7 @@ def dates_card(t):
         span = span.format(open=t["open"][1].rsplit(",", 1)[0])
         items = "\n".join(
             f'        <li data-date="{iso}"{" data-open" if OPENING_RE.search(title) else ""}><span class="dc-date">{label}</span>'
-            f'<span class="dc-title">{escape(title + (t["test_note"] if iso == "2027-01-08" else ""))}</span></li>'
+            f'<span class="dc-title">{rich(title + (t["test_note"] if iso == "2027-01-08" else ""))}</span></li>'
             for iso, label, title, p in dates if p == phase
         )
         span_html = f'<span class="dc-span">{span}</span>' if span else ""
@@ -290,10 +298,10 @@ def ticker(key, t):
     for iso, label, title, _p in task_dates(t):
         title = title + (t["test_note"] if iso == "2027-01-08" else "")
         if label == last:   # two milestones on one day share one item
-            items[-1] = items[-1].replace("</span>", f"; {escape(title)}</span>")
+            items[-1] = items[-1].replace("</span>", f"; {rich(title)}</span>")
             continue
         last = label
-        items.append(f'<span class="tk" data-date="{iso}"><b>{label}</b>{escape(title)}</span>')
+        items.append(f'<span class="tk" data-date="{iso}"><b>{label}</b>{rich(title)}</span>')
     o = TASKS[t["other"]]
     items += [
         '<span class="tk"><b>LangCode 2027</b>Co-located with <a href="https://2027.naacl.org/" target="_blank" rel="noopener">NAACL 2027</a> · June 1–5, 2027 · San Francisco, California</span>',
