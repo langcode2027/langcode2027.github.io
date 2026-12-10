@@ -365,6 +365,7 @@ def submit_band(t):
 def page_header(key, t, title, desc, photo, ico):
     return f"""<section class="page-head" style="--photo: url('/media/photos/{photo}')">
   <div class="wrap">
+    <p class="nb-row"><a class="naacl-badge" href="https://2027.naacl.org/" target="_blank" rel="noopener"><span class="nb-lead">Co-located with</span><span class="nb-name">NAACL 2027</span><span class="nb-url">2027.naacl.org&nbsp;&#8599;</span></a></p>
     <p class="crumbs"><a href="/">LangCode 2027</a> <span aria-hidden="true">/</span> <a href="{url(key, "home")}">Task {t["n"]}</a> <span aria-hidden="true">/</span> {escape(title)}</p>
     <h1>{icon(ico, "ico ico-h1")}{escape(title)}</h1>
     <p class="page-desc">{escape(desc)}</p>
@@ -438,7 +439,7 @@ def render(key, i):
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/task.css?v=18">
+  <link rel="stylesheet" href="/css/task.css?v=19">
 </head>
 <body class="{t["cls"]} page-{slug}">
 
