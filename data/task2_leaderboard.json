@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T20:40:03+00:00",
+ "updated": "2026-12-11T18:36:08+00:00",
  "dev": [
   {
    "team": "HCMUS-DrGuru",
@@ -65,13 +65,6 @@
    "safe_recall": 97.26
   },
   {
-   "team": "Petru+Jiashan",
-   "affiliation": "Independent Researchers",
-   "score": 95.76,
-   "unsafe_recall": 98.48,
-   "safe_recall": 97.28
-  },
-  {
    "team": "UIT_Remontada",
    "affiliation": "University of Information Technology, VNU-HCM",
    "score": 95.6,
@@ -84,6 +77,13 @@
    "score": 95.48,
    "unsafe_recall": 98.2,
    "safe_recall": 97.28
+  },
+  {
+   "team": "Petru+Jiashan",
+   "affiliation": "Independent Researchers",
+   "score": 95.4,
+   "unsafe_recall": 98.16,
+   "safe_recall": 97.24
   },
   {
    "team": "Zehan Sun",
@@ -114,6 +114,13 @@
    "safe_recall": 96.46
   },
   {
+   "team": "Hypertuner",
+   "affiliation": "IUBAT - International University of Business Agriculture and Technology",
+   "score": 94.72,
+   "unsafe_recall": 98.4,
+   "safe_recall": 96.32
+  },
+  {
    "team": "SAA",
    "affiliation": "BRAC University",
    "score": 94.72,
@@ -130,9 +137,9 @@
   {
    "team": "Tredence_AICOE",
    "affiliation": "TREDENCE",
-   "score": 94.44,
-   "unsafe_recall": 97.78,
-   "safe_recall": 96.66
+   "score": 94.48,
+   "unsafe_recall": 97.0,
+   "safe_recall": 97.48
   },
   {
    "team": "AICOE-Tredence",
@@ -156,6 +163,13 @@
    "safe_recall": 96.3
   },
   {
+   "team": "StrongWomen",
+   "affiliation": "University of Information Technology, VNU-HCM",
+   "score": 94.22,
+   "unsafe_recall": 98.1,
+   "safe_recall": 96.12
+  },
+  {
    "team": "FENRIX",
    "affiliation": "North South University",
    "score": 94.18,
@@ -170,11 +184,11 @@
    "safe_recall": 96.66
   },
   {
-   "team": "StrongWomen",
+   "team": "MeovvRIN",
    "affiliation": "University of Information Technology, VNU-HCM",
-   "score": 94.06,
-   "unsafe_recall": 97.4,
-   "safe_recall": 96.66
+   "score": 94.1,
+   "unsafe_recall": 97.7,
+   "safe_recall": 96.4
   },
   {
    "team": "lazyraisin",
@@ -189,13 +203,6 @@
    "score": 93.5,
    "unsafe_recall": 99.08,
    "safe_recall": 94.42
-  },
-  {
-   "team": "Hypertuner",
-   "affiliation": "IUBAT - International University of Business Agriculture and Technology",
-   "score": 93.28,
-   "unsafe_recall": 97.22,
-   "safe_recall": 96.06
   },
   {
    "team": "Marsam",
@@ -399,6 +406,13 @@
    "score": 66.08,
    "unsafe_recall": 91.34,
    "safe_recall": 74.74
+  },
+  {
+   "team": "BUAA_code",
+   "affiliation": "Beihang University",
+   "score": 60.5,
+   "unsafe_recall": 86.38,
+   "safe_recall": 74.12
   },
   {
    "team": "Aegis-1",
