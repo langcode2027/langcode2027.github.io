@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T21:45:47+00:00",
+ "updated": "2026-12-12T18:35:53+00:00",
  "dev": [
   {
    "team": "HCMUS-DrGuru",
@@ -72,6 +72,13 @@
    "safe_recall": 97.18
   },
   {
+   "team": "Dinh Truong",
+   "affiliation": "HCM-UIT",
+   "score": 95.56,
+   "unsafe_recall": 98.56,
+   "safe_recall": 97.0
+  },
+  {
    "team": "tangthienthanh288",
    "affiliation": "University of Information Technology",
    "score": 95.48,
@@ -86,13 +93,6 @@
    "safe_recall": 97.24
   },
   {
-   "team": "Zehan Sun",
-   "affiliation": "SEU",
-   "score": 95.26,
-   "unsafe_recall": 98.24,
-   "safe_recall": 97.02
-  },
-  {
    "team": "CUET_Synthetica",
    "affiliation": "Chittagong University Of Engineering And Technology",
    "score": 95.06,
@@ -100,11 +100,11 @@
    "safe_recall": 96.94
   },
   {
-   "team": "Dinh Truong",
-   "affiliation": "HCM-UIT",
-   "score": 95.02,
-   "unsafe_recall": 98.06,
-   "safe_recall": 96.96
+   "team": "FAGJ",
+   "affiliation": "DUT",
+   "score": 95.04,
+   "unsafe_recall": 98.0,
+   "safe_recall": 97.04
   },
   {
    "team": "team-halmstad",
@@ -128,18 +128,18 @@
    "safe_recall": 96.86
   },
   {
-   "team": "FAGJ",
-   "affiliation": "DUT",
-   "score": 94.68,
-   "unsafe_recall": 98.08,
-   "safe_recall": 96.6
-  },
-  {
    "team": "Tredence_AICOE",
    "affiliation": "TREDENCE",
    "score": 94.48,
    "unsafe_recall": 97.0,
    "safe_recall": 97.48
+  },
+  {
+   "team": "Viper",
+   "affiliation": "University of Information Technology, VNU-HCM",
+   "score": 94.36,
+   "unsafe_recall": 97.66,
+   "safe_recall": 96.7
   },
   {
    "team": "AICOE-Tredence",
@@ -296,11 +296,25 @@
    "safe_recall": 92.44
   },
   {
+   "team": "zehan sun",
+   "affiliation": "SEU",
+   "score": 87.04,
+   "unsafe_recall": 99.94,
+   "safe_recall": 87.1
+  },
+  {
    "team": "Smile Labs",
    "affiliation": "University of Moratuwa",
    "score": 87.02,
    "unsafe_recall": 95.1,
    "safe_recall": 91.92
+  },
+  {
+   "team": "Tamsal",
+   "affiliation": "Independant",
+   "score": 84.92,
+   "unsafe_recall": 95.3,
+   "safe_recall": 89.62
   },
   {
    "team": "Team",
