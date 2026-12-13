@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T20:18:35+00:00",
+ "updated": "2026-12-13T18:36:05+00:00",
  "dev": [
   {
    "team": "ctree4113",
@@ -9,6 +9,11 @@
   {
    "team": "Linguistic Slayers",
    "affiliation": "Osmania University, Thomson Reuters",
+   "score": 100.0
+  },
+  {
+   "team": "Tamsal",
+   "affiliation": "Independent",
    "score": 99.8
   },
   {
@@ -27,9 +32,19 @@
    "score": 98.0
   },
   {
+   "team": "StrongWomen",
+   "affiliation": "University of Information Technology, VNU-HCM",
+   "score": 98.0
+  },
+  {
    "team": "A",
    "affiliation": "Team001",
    "score": 97.4
+  },
+  {
+   "team": "fallen_angels",
+   "affiliation": "N/A",
+   "score": 97.2
   },
   {
    "team": "RaRa_IUBAT",
@@ -40,11 +55,6 @@
    "team": "Triptych",
    "affiliation": "Amherst College, UMass Amherst, USF",
    "score": 96.4
-  },
-  {
-   "team": "StrongWomen",
-   "affiliation": "University of Information Technology, VNU-HCM",
-   "score": 96.0
   },
   {
    "team": "SAA",
@@ -95,6 +105,11 @@
    "team": "Team Albatross",
    "affiliation": "IIUC",
    "score": 38.6
+  },
+  {
+   "team": "PromptX",
+   "affiliation": "North South University",
+   "score": 8.2
   },
   {
    "team": "JFO",

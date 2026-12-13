@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T20:29:37+00:00",
+ "updated": "2026-12-13T18:36:05+00:00",
  "dev": [
   {
    "team": "HCMUS-DrGuru",
@@ -25,9 +25,9 @@
   {
    "team": "ctree4113",
    "affiliation": "Carnegie Mellon University",
-   "score": 96.64,
-   "unsafe_recall": 98.88,
-   "safe_recall": 97.76
+   "score": 96.7,
+   "unsafe_recall": 98.84,
+   "safe_recall": 97.86
   },
   {
    "team": "NSSL-SpringRain555",
@@ -44,13 +44,6 @@
    "safe_recall": 97.7
   },
   {
-   "team": "NPGL",
-   "affiliation": "University of Information Technology, VNU-HCM",
-   "score": 96.12,
-   "unsafe_recall": 98.62,
-   "safe_recall": 97.5
-  },
-  {
    "team": "Tagore",
    "affiliation": "MTU",
    "score": 96.02,
@@ -58,18 +51,18 @@
    "safe_recall": 97.58
   },
   {
+   "team": "NPGL",
+   "affiliation": "University of Information Technology, VNU-HCM",
+   "score": 95.96,
+   "unsafe_recall": 98.96,
+   "safe_recall": 97.0
+  },
+  {
    "team": "CUET_AL_Masaar",
    "affiliation": "CUET",
    "score": 95.94,
    "unsafe_recall": 98.68,
    "safe_recall": 97.26
-  },
-  {
-   "team": "UIT_Remontada",
-   "affiliation": "University of Information Technology, VNU-HCM",
-   "score": 95.6,
-   "unsafe_recall": 98.42,
-   "safe_recall": 97.18
   },
   {
    "team": "Dinh Truong",
@@ -81,9 +74,9 @@
   {
    "team": "tangthienthanh288",
    "affiliation": "University of Information Technology",
-   "score": 95.48,
-   "unsafe_recall": 98.2,
-   "safe_recall": 97.28
+   "score": 95.56,
+   "unsafe_recall": 98.24,
+   "safe_recall": 97.32
   },
   {
    "team": "Petru+Jiashan",
@@ -91,6 +84,20 @@
    "score": 95.4,
    "unsafe_recall": 98.16,
    "safe_recall": 97.24
+  },
+  {
+   "team": "daydayup",
+   "affiliation": "ocean university of china",
+   "score": 95.34,
+   "unsafe_recall": 98.0,
+   "safe_recall": 97.34
+  },
+  {
+   "team": "Zehan Sun",
+   "affiliation": "SEU",
+   "score": 95.26,
+   "unsafe_recall": 98.24,
+   "safe_recall": 97.02
   },
   {
    "team": "CUET_Synthetica",
@@ -114,6 +121,13 @@
    "safe_recall": 96.46
   },
   {
+   "team": "Tamsal",
+   "affiliation": "Independent",
+   "score": 94.8,
+   "unsafe_recall": 98.14,
+   "safe_recall": 96.66
+  },
+  {
    "team": "Hypertuner",
    "affiliation": "IUBAT - International University of Business Agriculture and Technology",
    "score": 94.72,
@@ -126,6 +140,13 @@
    "score": 94.72,
    "unsafe_recall": 97.86,
    "safe_recall": 96.86
+  },
+  {
+   "team": "Viper",
+   "affiliation": "University of Information Technology, VNU-HCM",
+   "score": 94.66,
+   "unsafe_recall": 98.2,
+   "safe_recall": 96.46
   },
   {
    "team": "FENRIX",
@@ -142,13 +163,6 @@
    "safe_recall": 97.48
   },
   {
-   "team": "Viper",
-   "affiliation": "University of Information Technology, VNU-HCM",
-   "score": 94.36,
-   "unsafe_recall": 97.66,
-   "safe_recall": 96.7
-  },
-  {
    "team": "AICOE-Tredence",
    "affiliation": "TREDENCE",
    "score": 94.36,
@@ -161,13 +175,6 @@
    "score": 94.34,
    "unsafe_recall": 97.78,
    "safe_recall": 96.56
-  },
-  {
-   "team": "daydayup",
-   "affiliation": "Ocean University Of China",
-   "score": 94.24,
-   "unsafe_recall": 97.94,
-   "safe_recall": 96.3
   },
   {
    "team": "StrongWomen",
@@ -212,11 +219,11 @@
    "safe_recall": 95.5
   },
   {
-   "team": "Tamsal",
-   "affiliation": "Independant",
-   "score": 92.8,
-   "unsafe_recall": 96.8,
-   "safe_recall": 96.0
+   "team": "UIT_Remontada",
+   "affiliation": "University of Information Technology, VNU-HCM",
+   "score": 92.76,
+   "unsafe_recall": 96.6,
+   "safe_recall": 96.16
   },
   {
    "team": "Team_Nit",
@@ -308,13 +315,6 @@
    "score": 87.66,
    "unsafe_recall": 95.22,
    "safe_recall": 92.44
-  },
-  {
-   "team": "zehan sun",
-   "affiliation": "SEU",
-   "score": 87.04,
-   "unsafe_recall": 99.94,
-   "safe_recall": 87.1
   },
   {
    "team": "Smile Labs",
@@ -413,6 +413,13 @@
    "score": 72.88,
    "unsafe_recall": 80.0,
    "safe_recall": 92.88
+  },
+  {
+   "team": "GreenHand",
+   "affiliation": "Independant",
+   "score": 68.4,
+   "unsafe_recall": 90.06,
+   "safe_recall": 78.34
   },
   {
    "team": "BabySign",
