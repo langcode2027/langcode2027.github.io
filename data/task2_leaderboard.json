@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T18:36:05+00:00",
+ "updated": "2026-12-13T19:46:35+00:00",
  "dev": [
   {
    "team": "HCMUS-DrGuru",
@@ -65,6 +65,20 @@
    "safe_recall": 97.26
   },
   {
+   "team": "UIT_Remontada",
+   "affiliation": "University of Information Technology, VNU-HCM",
+   "score": 95.64,
+   "unsafe_recall": 98.24,
+   "safe_recall": 97.4
+  },
+  {
+   "team": "Tamsal",
+   "affiliation": "Independent",
+   "score": 95.6,
+   "unsafe_recall": 98.48,
+   "safe_recall": 97.12
+  },
+  {
    "team": "Dinh Truong",
    "affiliation": "HCM-UIT",
    "score": 95.56,
@@ -100,6 +114,13 @@
    "safe_recall": 97.02
   },
   {
+   "team": "Viper",
+   "affiliation": "University of Information Technology, VNU-HCM",
+   "score": 95.2,
+   "unsafe_recall": 98.24,
+   "safe_recall": 96.96
+  },
+  {
    "team": "CUET_Synthetica",
    "affiliation": "Chittagong University Of Engineering And Technology",
    "score": 95.06,
@@ -121,13 +142,6 @@
    "safe_recall": 96.46
   },
   {
-   "team": "Tamsal",
-   "affiliation": "Independent",
-   "score": 94.8,
-   "unsafe_recall": 98.14,
-   "safe_recall": 96.66
-  },
-  {
    "team": "Hypertuner",
    "affiliation": "IUBAT - International University of Business Agriculture and Technology",
    "score": 94.72,
@@ -140,13 +154,6 @@
    "score": 94.72,
    "unsafe_recall": 97.86,
    "safe_recall": 96.86
-  },
-  {
-   "team": "Viper",
-   "affiliation": "University of Information Technology, VNU-HCM",
-   "score": 94.66,
-   "unsafe_recall": 98.2,
-   "safe_recall": 96.46
   },
   {
    "team": "FENRIX",
@@ -217,13 +224,6 @@
    "score": 92.8,
    "unsafe_recall": 97.3,
    "safe_recall": 95.5
-  },
-  {
-   "team": "UIT_Remontada",
-   "affiliation": "University of Information Technology, VNU-HCM",
-   "score": 92.76,
-   "unsafe_recall": 96.6,
-   "safe_recall": 96.16
   },
   {
    "team": "Team_Nit",
