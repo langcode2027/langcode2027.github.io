@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T19:38:49+00:00",
+ "updated": "2026-12-14T18:36:27+00:00",
  "dev": [
   {
    "team": "ctree4113",
@@ -20,6 +20,11 @@
    "team": "SOLID",
    "affiliation": "IUBAT - International University of Business Agriculture and Technology",
    "score": 99.8
+  },
+  {
+   "team": "Team M2B",
+   "affiliation": "Brac University",
+   "score": 99.4
   },
   {
    "team": "VNNZ",
@@ -82,9 +87,9 @@
    "score": 93.2
   },
   {
-   "team": "Team M2B",
-   "affiliation": "Brac University",
-   "score": 76.6
+   "team": "PromptX",
+   "affiliation": "North South University",
+   "score": 87.0
   },
   {
    "team": "LangFusion_NAM",
@@ -105,11 +110,6 @@
    "team": "Team Albatross",
    "affiliation": "IIUC",
    "score": 38.6
-  },
-  {
-   "team": "PromptX",
-   "affiliation": "North South University",
-   "score": 8.2
   },
   {
    "team": "JFO",
