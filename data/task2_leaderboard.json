@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T18:36:26+00:00",
+ "updated": "2026-12-16T00:57:10+00:00",
  "dev": [
   {
    "team": "HCMUS-DrGuru",
@@ -226,6 +226,13 @@
    "safe_recall": 94.42
   },
   {
+   "team": "Aditya Reddy",
+   "affiliation": "Independent",
+   "score": 93.34,
+   "unsafe_recall": 97.56,
+   "safe_recall": 95.78
+  },
+  {
    "team": "Marsam",
    "affiliation": "University of Scholars",
    "score": 92.8,
@@ -301,13 +308,6 @@
    "score": 89.56,
    "unsafe_recall": 96.58,
    "safe_recall": 92.98
-  },
-  {
-   "team": "Aditya Reddy",
-   "affiliation": "Independent",
-   "score": 88.04,
-   "unsafe_recall": 96.06,
-   "safe_recall": 91.98
   },
   {
    "team": "RaRa_IUBAT",
