@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T00:57:10+00:00",
+ "updated": "2026-12-16T15:51:29+00:00",
  "dev": [
   {
    "team": "HCMUS-DrGuru",
@@ -16,13 +16,6 @@
    "safe_recall": 97.82
   },
   {
-   "team": "ctree4113",
-   "affiliation": "Carnegie Mellon University",
-   "score": 96.82,
-   "unsafe_recall": 98.9,
-   "safe_recall": 97.92
-  },
-  {
    "team": "X",
    "affiliation": "BUET",
    "score": 96.8,
@@ -30,11 +23,25 @@
    "safe_recall": 97.7
   },
   {
+   "team": "ctree4113",
+   "affiliation": "Carnegie Mellon University",
+   "score": 96.68,
+   "unsafe_recall": 98.8,
+   "safe_recall": 97.88
+  },
+  {
    "team": "NSSL-SpringRain555",
    "affiliation": "National Chung Cheng University",
    "score": 96.32,
    "unsafe_recall": 98.98,
    "safe_recall": 97.34
+  },
+  {
+   "team": "KKL",
+   "affiliation": "GaTech",
+   "score": 96.32,
+   "unsafe_recall": 98.72,
+   "safe_recall": 97.6
   },
   {
    "team": "Wings of Freedom",
@@ -72,18 +79,18 @@
    "safe_recall": 97.22
   },
   {
-   "team": "KKL",
-   "affiliation": "GaTech",
-   "score": 95.74,
-   "unsafe_recall": 98.44,
-   "safe_recall": 97.3
+   "team": "Aditya Reddy",
+   "affiliation": "Independent",
+   "score": 95.86,
+   "unsafe_recall": 98.38,
+   "safe_recall": 97.48
   },
   {
-   "team": "UIT_Remontada",
+   "team": "MeovvRIN",
    "affiliation": "University of Information Technology, VNU-HCM",
-   "score": 95.64,
-   "unsafe_recall": 98.3,
-   "safe_recall": 97.34
+   "score": 95.7,
+   "unsafe_recall": 98.22,
+   "safe_recall": 97.48
   },
   {
    "team": "Dinh Truong",
@@ -100,18 +107,18 @@
    "safe_recall": 97.32
   },
   {
-   "team": "MeovvRIN",
+   "team": "UIT_Remontada",
    "affiliation": "University of Information Technology, VNU-HCM",
-   "score": 95.54,
-   "unsafe_recall": 98.3,
-   "safe_recall": 97.24
+   "score": 95.5,
+   "unsafe_recall": 98.18,
+   "safe_recall": 97.32
   },
   {
    "team": "zehan",
    "affiliation": "SEU",
-   "score": 95.44,
-   "unsafe_recall": 98.44,
-   "safe_recall": 97.0
+   "score": 95.4,
+   "unsafe_recall": 98.42,
+   "safe_recall": 96.98
   },
   {
    "team": "Petru+Jiashan",
@@ -142,18 +149,18 @@
    "safe_recall": 96.94
   },
   {
-   "team": "TREDENCE_AICOE",
-   "affiliation": "TREDENCE",
-   "score": 95.04,
-   "unsafe_recall": 98.28,
-   "safe_recall": 96.76
-  },
-  {
    "team": "FAGJ",
    "affiliation": "DUT",
    "score": 95.04,
    "unsafe_recall": 98.0,
    "safe_recall": 97.04
+  },
+  {
+   "team": "TREDENCE_AICOE",
+   "affiliation": "TREDENCE",
+   "score": 95.0,
+   "unsafe_recall": 98.62,
+   "safe_recall": 96.38
   },
   {
    "team": "team-halmstad",
@@ -226,13 +233,6 @@
    "safe_recall": 94.42
   },
   {
-   "team": "Aditya Reddy",
-   "affiliation": "Independent",
-   "score": 93.34,
-   "unsafe_recall": 97.56,
-   "safe_recall": 95.78
-  },
-  {
    "team": "Marsam",
    "affiliation": "University of Scholars",
    "score": 92.8,
@@ -273,6 +273,13 @@
    "score": 91.34,
    "unsafe_recall": 97.02,
    "safe_recall": 94.32
+  },
+  {
+   "team": "Ariyan",
+   "affiliation": "Khulna University of Engineering & Technology",
+   "score": 91.2,
+   "unsafe_recall": 95.82,
+   "safe_recall": 95.38
   },
   {
    "team": "550",
@@ -413,6 +420,13 @@
    "score": 77.0,
    "unsafe_recall": 90.62,
    "safe_recall": 86.38
+  },
+  {
+   "team": "UIT-CaoSon",
+   "affiliation": "University of Information Technology, VNU-HCM",
+   "score": 75.32,
+   "unsafe_recall": 90.96,
+   "safe_recall": 84.36
   },
   {
    "team": "GenreMinds",
