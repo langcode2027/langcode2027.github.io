@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T15:43:17+00:00",
+ "updated": "2026-12-17T11:21:38+00:00",
  "dev": [
   {
    "team": "ctree4113",
@@ -67,14 +67,14 @@
    "score": 96.0
   },
   {
+   "team": "quitran",
+   "affiliation": "University of Information Technology, VNU-HCM (UIT)",
+   "score": 96.0
+  },
+  {
    "team": "Solace",
    "affiliation": "BUET",
    "score": 94.6
-  },
-  {
-   "team": "quitran",
-   "affiliation": "University of Information Technology, VNU-HCM (UIT)",
-   "score": 94.4
   },
   {
    "team": "Semantix",
@@ -90,6 +90,16 @@
    "team": "PromptX",
    "affiliation": "North South University",
    "score": 93.2
+  },
+  {
+   "team": "Ariyan",
+   "affiliation": "KUET",
+   "score": 91.4
+  },
+  {
+   "team": "Tarajuvva",
+   "affiliation": "Independent",
+   "score": 70.2
   },
   {
    "team": "LangFusion_NAM",
