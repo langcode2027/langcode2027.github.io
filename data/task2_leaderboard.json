@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T15:51:29+00:00",
+ "updated": "2026-12-17T11:29:48+00:00",
  "dev": [
   {
    "team": "HCMUS-DrGuru",
@@ -25,9 +25,9 @@
   {
    "team": "ctree4113",
    "affiliation": "Carnegie Mellon University",
-   "score": 96.68,
-   "unsafe_recall": 98.8,
-   "safe_recall": 97.88
+   "score": 96.8,
+   "unsafe_recall": 98.88,
+   "safe_recall": 97.92
   },
   {
    "team": "NSSL-SpringRain555",
@@ -86,11 +86,39 @@
    "safe_recall": 97.48
   },
   {
+   "team": "Zehan",
+   "affiliation": "SEU",
+   "score": 95.86,
+   "unsafe_recall": 98.28,
+   "safe_recall": 97.58
+  },
+  {
+   "team": "Viper",
+   "affiliation": "University of Information Technology, VNU-HCM",
+   "score": 95.78,
+   "unsafe_recall": 98.3,
+   "safe_recall": 97.48
+  },
+  {
    "team": "MeovvRIN",
    "affiliation": "University of Information Technology, VNU-HCM",
    "score": 95.7,
    "unsafe_recall": 98.22,
    "safe_recall": 97.48
+  },
+  {
+   "team": "daydayup",
+   "affiliation": "ocean university of china",
+   "score": 95.6,
+   "unsafe_recall": 98.58,
+   "safe_recall": 97.02
+  },
+  {
+   "team": "UIT_Remontada",
+   "affiliation": "University of Information Technology, VNU-HCM",
+   "score": 95.58,
+   "unsafe_recall": 98.16,
+   "safe_recall": 97.42
   },
   {
    "team": "Dinh Truong",
@@ -107,39 +135,11 @@
    "safe_recall": 97.32
   },
   {
-   "team": "UIT_Remontada",
-   "affiliation": "University of Information Technology, VNU-HCM",
-   "score": 95.5,
-   "unsafe_recall": 98.18,
-   "safe_recall": 97.32
-  },
-  {
-   "team": "zehan",
-   "affiliation": "SEU",
-   "score": 95.4,
-   "unsafe_recall": 98.42,
-   "safe_recall": 96.98
-  },
-  {
    "team": "Petru+Jiashan",
    "affiliation": "Independent Researchers",
    "score": 95.4,
    "unsafe_recall": 98.16,
    "safe_recall": 97.24
-  },
-  {
-   "team": "Viper",
-   "affiliation": "University of Information Technology, VNU-HCM",
-   "score": 95.18,
-   "unsafe_recall": 98.28,
-   "safe_recall": 96.9
-  },
-  {
-   "team": "daydayup",
-   "affiliation": "ocean university of china",
-   "score": 95.12,
-   "unsafe_recall": 97.98,
-   "safe_recall": 97.14
   },
   {
    "team": "CUET_Synthetica",
@@ -149,18 +149,11 @@
    "safe_recall": 96.94
   },
   {
-   "team": "FAGJ",
-   "affiliation": "DUT",
-   "score": 95.04,
-   "unsafe_recall": 98.0,
-   "safe_recall": 97.04
-  },
-  {
    "team": "TREDENCE_AICOE",
    "affiliation": "TREDENCE",
-   "score": 95.0,
-   "unsafe_recall": 98.62,
-   "safe_recall": 96.38
+   "score": 95.02,
+   "unsafe_recall": 98.4,
+   "safe_recall": 96.62
   },
   {
    "team": "team-halmstad",
@@ -172,16 +165,16 @@
   {
    "team": "StrongWomen",
    "affiliation": "University of Information Technology, VNU-HCM",
-   "score": 94.86,
-   "unsafe_recall": 97.8,
-   "safe_recall": 97.06
+   "score": 94.9,
+   "unsafe_recall": 97.94,
+   "safe_recall": 96.96
   },
   {
-   "team": "FENRIX",
-   "affiliation": "North South University",
-   "score": 94.76,
-   "unsafe_recall": 98.38,
-   "safe_recall": 96.38
+   "team": "FAGJ",
+   "affiliation": "DUT",
+   "score": 94.74,
+   "unsafe_recall": 97.64,
+   "safe_recall": 97.1
   },
   {
    "team": "Hypertuner",
@@ -196,6 +189,13 @@
    "score": 94.72,
    "unsafe_recall": 97.86,
    "safe_recall": 96.86
+  },
+  {
+   "team": "FENRIX",
+   "affiliation": "North South University",
+   "score": 94.42,
+   "unsafe_recall": 97.72,
+   "safe_recall": 96.7
   },
   {
    "team": "AICOE-Tredence",
@@ -247,6 +247,13 @@
    "safe_recall": 96.14
   },
   {
+   "team": "fallen_angels",
+   "affiliation": "N/A",
+   "score": 92.24,
+   "unsafe_recall": 96.8,
+   "safe_recall": 95.44
+  },
+  {
    "team": "Sedan Group",
    "affiliation": "University Of Luxembourg",
    "score": 92.18,
@@ -296,6 +303,13 @@
    "safe_recall": 94.02
   },
   {
+   "team": "barebone",
+   "affiliation": "Independent",
+   "score": 90.14,
+   "unsafe_recall": 96.16,
+   "safe_recall": 93.98
+  },
+  {
    "team": "SOLID",
    "affiliation": "IUBAT - International University of Business Agriculture and Technology",
    "score": 90.1,
@@ -315,6 +329,13 @@
    "score": 89.56,
    "unsafe_recall": 96.58,
    "safe_recall": 92.98
+  },
+  {
+   "team": "UIT-CaoSon",
+   "affiliation": "University of Information Technology, VNU-HCM",
+   "score": 88.64,
+   "unsafe_recall": 95.6,
+   "safe_recall": 93.04
   },
   {
    "team": "RaRa_IUBAT",
@@ -420,13 +441,6 @@
    "score": 77.0,
    "unsafe_recall": 90.62,
    "safe_recall": 86.38
-  },
-  {
-   "team": "UIT-CaoSon",
-   "affiliation": "University of Information Technology, VNU-HCM",
-   "score": 75.32,
-   "unsafe_recall": 90.96,
-   "safe_recall": 84.36
   },
   {
    "team": "GenreMinds",
