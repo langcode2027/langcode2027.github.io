@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T11:21:38+00:00",
+ "updated": "2026-12-18T10:53:59+00:00",
  "dev": [
   {
    "team": "ctree4113",
@@ -9,6 +9,11 @@
   {
    "team": "Linguistic Slayers",
    "affiliation": "Osmania University, Thomson Reuters",
+   "score": 100.0
+  },
+  {
+   "team": "smallfish",
+   "affiliation": "Astera Institute",
    "score": 100.0
   },
   {
