@@ -1,13 +1,6 @@
 {
- "updated": "2026-12-19T10:31:07+00:00",
+ "updated": "2026-12-19T21:36:23+00:00",
  "dev": [
-  {
-   "team": "HCMUS-DrGuru",
-   "affiliation": "University of Science, VNU-HCM",
-   "score": 97.66,
-   "unsafe_recall": 99.26,
-   "safe_recall": 98.4
-  },
   {
    "team": "PromptSentinel",
    "affiliation": "Brac University",
@@ -86,18 +79,25 @@
    "safe_recall": 97.48
   },
   {
-   "team": "Viper",
-   "affiliation": "University of Information Technology, VNU-HCM",
-   "score": 95.84,
-   "unsafe_recall": 98.3,
-   "safe_recall": 97.54
-  },
-  {
    "team": "MeovvRIN",
    "affiliation": "University of Information Technology, VNU-HCM",
    "score": 95.78,
    "unsafe_recall": 98.28,
    "safe_recall": 97.5
+  },
+  {
+   "team": "barebone",
+   "affiliation": "Independent",
+   "score": 95.74,
+   "unsafe_recall": 98.42,
+   "safe_recall": 97.32
+  },
+  {
+   "team": "Viper",
+   "affiliation": "University of Information Technology, VNU-HCM",
+   "score": 95.7,
+   "unsafe_recall": 98.26,
+   "safe_recall": 97.44
   },
   {
    "team": "daydayup",
@@ -135,6 +135,13 @@
    "safe_recall": 97.32
   },
   {
+   "team": "HCMUS-DrGuru",
+   "affiliation": "University of Science, VNU-HCM",
+   "score": 95.4,
+   "unsafe_recall": 98.18,
+   "safe_recall": 97.22
+  },
+  {
    "team": "Petru+Jiashan",
    "affiliation": "Independent Researchers",
    "score": 95.4,
@@ -154,13 +161,6 @@
    "score": 95.14,
    "unsafe_recall": 98.06,
    "safe_recall": 97.08
-  },
-  {
-   "team": "barebone",
-   "affiliation": "Independent",
-   "score": 95.12,
-   "unsafe_recall": 98.42,
-   "safe_recall": 96.7
   },
   {
    "team": "CUET_Synthetica",
@@ -378,6 +378,13 @@
    "score": 87.02,
    "unsafe_recall": 95.1,
    "safe_recall": 91.92
+  },
+  {
+   "team": "BrokenPipe",
+   "affiliation": "NSU, RUET",
+   "score": 86.54,
+   "unsafe_recall": 95.2,
+   "safe_recall": 91.34
   },
   {
    "team": "Team",
