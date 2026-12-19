@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T10:53:59+00:00",
+ "updated": "2026-12-19T04:42:41+00:00",
  "dev": [
   {
    "team": "ctree4113",
@@ -32,6 +32,11 @@
    "score": 99.4
   },
   {
+   "team": "fallen_angels",
+   "affiliation": "N/A",
+   "score": 99.0
+  },
+  {
    "team": "VNNZ",
    "affiliation": "Independent",
    "score": 99.0
@@ -50,11 +55,6 @@
    "team": "A",
    "affiliation": "Team001",
    "score": 97.4
-  },
-  {
-   "team": "fallen_angels",
-   "affiliation": "N/A",
-   "score": 97.2
   },
   {
    "team": "RaRa_IUBAT",
@@ -144,6 +144,11 @@
   {
    "team": "ocdokc",
    "affiliation": "dmlcdsd",
+   "score": 0.0
+  },
+  {
+   "team": "Park Hae Yong",
+   "affiliation": "Independent",
    "score": 0.0
   }
  ],
