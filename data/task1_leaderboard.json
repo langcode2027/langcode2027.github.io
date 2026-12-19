@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T04:42:41+00:00",
+ "updated": "2026-12-19T10:24:55+00:00",
  "dev": [
   {
    "team": "ctree4113",
@@ -27,14 +27,14 @@
    "score": 99.8
   },
   {
+   "team": "fallen_angels",
+   "affiliation": "N/A",
+   "score": 99.6
+  },
+  {
    "team": "Team M2B",
    "affiliation": "Brac University",
    "score": 99.4
-  },
-  {
-   "team": "fallen_angels",
-   "affiliation": "N/A",
-   "score": 99.0
   },
   {
    "team": "VNNZ",
@@ -52,14 +52,14 @@
    "score": 98.0
   },
   {
+   "team": "RaRa_IUBAT",
+   "affiliation": "International University of Business Agriculture and Technology (IUBAT)",
+   "score": 97.8
+  },
+  {
    "team": "A",
    "affiliation": "Team001",
    "score": 97.4
-  },
-  {
-   "team": "RaRa_IUBAT",
-   "affiliation": "International University of Business Agriculture and Technology (IUBAT)",
-   "score": 96.6
   },
   {
    "team": "Triptych",
@@ -112,6 +112,11 @@
    "score": 68.6
   },
   {
+   "team": "Niharika Rao",
+   "affiliation": "Independent Researcher",
+   "score": 64.8
+  },
+  {
    "team": "quantum_quest",
    "affiliation": "University Of Asia Pacific",
    "score": 60.0
@@ -120,11 +125,6 @@
    "team": "IIT Patna",
    "affiliation": "AI Inference Engineer",
    "score": 43.8
-  },
-  {
-   "team": "Niharika Rao",
-   "affiliation": "Independent Researcher",
-   "score": 42.6
   },
   {
    "team": "Team Albatross",
