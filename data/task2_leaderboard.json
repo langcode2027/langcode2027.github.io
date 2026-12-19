@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T04:42:41+00:00",
+ "updated": "2026-12-19T10:31:07+00:00",
  "dev": [
   {
    "team": "HCMUS-DrGuru",
@@ -100,18 +100,18 @@
    "safe_recall": 97.5
   },
   {
+   "team": "daydayup",
+   "affiliation": "ocean university of china",
+   "score": 95.66,
+   "unsafe_recall": 98.58,
+   "safe_recall": 97.08
+  },
+  {
    "team": "zehan",
    "affiliation": "SEU",
    "score": 95.64,
    "unsafe_recall": 99.02,
    "safe_recall": 96.62
-  },
-  {
-   "team": "daydayup",
-   "affiliation": "ocean university of china",
-   "score": 95.6,
-   "unsafe_recall": 98.58,
-   "safe_recall": 97.02
   },
   {
    "team": "UIT_Remontada",
@@ -205,6 +205,13 @@
    "safe_recall": 96.86
   },
   {
+   "team": "Kabir Raj Singh",
+   "affiliation": "Independent Researcher",
+   "score": 94.48,
+   "unsafe_recall": 97.78,
+   "safe_recall": 96.7
+  },
+  {
    "team": "AICOE-Tredence",
    "affiliation": "TREDENCE",
    "score": 94.36,
@@ -252,13 +259,6 @@
    "score": 92.66,
    "unsafe_recall": 96.52,
    "safe_recall": 96.14
-  },
-  {
-   "team": "Kabir Raj Singh",
-   "affiliation": "Independent Researcher",
-   "score": 92.5,
-   "unsafe_recall": 97.18,
-   "safe_recall": 95.32
   },
   {
    "team": "fallen_angels",
