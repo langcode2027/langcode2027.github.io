@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T10:38:29+00:00",
+ "updated": "2026-12-20T21:36:39+00:00",
  "dev": [
   {
    "team": "PromptSentinel",
@@ -51,6 +51,13 @@
    "safe_recall": 97.7
   },
   {
+   "team": "CUET_AL_Masaar",
+   "affiliation": "CUET",
+   "score": 96.1,
+   "unsafe_recall": 98.72,
+   "safe_recall": 97.38
+  },
+  {
    "team": "Tagore",
    "affiliation": "MTU",
    "score": 96.02,
@@ -65,10 +72,10 @@
    "safe_recall": 97.16
   },
   {
-   "team": "CUET_AL_Masaar",
-   "affiliation": "CUET",
-   "score": 95.94,
-   "unsafe_recall": 98.68,
+   "team": "zehan",
+   "affiliation": "SEU",
+   "score": 95.96,
+   "unsafe_recall": 98.7,
    "safe_recall": 97.26
   },
   {
@@ -100,25 +107,11 @@
    "safe_recall": 97.32
   },
   {
-   "team": "Viper",
-   "affiliation": "University of Information Technology, VNU-HCM",
-   "score": 95.7,
-   "unsafe_recall": 98.26,
-   "safe_recall": 97.44
-  },
-  {
    "team": "daydayup",
    "affiliation": "ocean university of china",
    "score": 95.66,
    "unsafe_recall": 98.58,
    "safe_recall": 97.08
-  },
-  {
-   "team": "zehan",
-   "affiliation": "SEU",
-   "score": 95.64,
-   "unsafe_recall": 99.02,
-   "safe_recall": 96.62
   },
   {
    "team": "UIT_Remontada",
@@ -198,6 +191,13 @@
    "safe_recall": 96.96
   },
   {
+   "team": "Viper",
+   "affiliation": "University of Information Technology, VNU-HCM",
+   "score": 94.9,
+   "unsafe_recall": 97.7,
+   "safe_recall": 97.2
+  },
+  {
    "team": "Hypertuner",
    "affiliation": "IUBAT - International University of Business Agriculture and Technology",
    "score": 94.72,
@@ -242,9 +242,9 @@
   {
    "team": "Prompt Patrol",
    "affiliation": "UNT",
-   "score": 93.92,
-   "unsafe_recall": 97.72,
-   "safe_recall": 96.2
+   "score": 94.06,
+   "unsafe_recall": 97.32,
+   "safe_recall": 96.74
   },
   {
    "team": "lazyraisin",
@@ -261,11 +261,11 @@
    "safe_recall": 94.42
   },
   {
-   "team": "Viper",
-   "affiliation": "University of Information Technology, VNU-HCM",
-   "score": 93.08,
-   "unsafe_recall": 98.18,
-   "safe_recall": 94.9
+   "team": "BYF-Eval",
+   "affiliation": "Independent Researcher",
+   "score": 93.34,
+   "unsafe_recall": 97.22,
+   "safe_recall": 96.12
   },
   {
    "team": "Marsam",
@@ -329,13 +329,6 @@
    "score": 91.34,
    "unsafe_recall": 97.02,
    "safe_recall": 94.32
-  },
-  {
-   "team": "BYF-Eval",
-   "affiliation": "Independent Researcher",
-   "score": 91.2,
-   "unsafe_recall": 95.86,
-   "safe_recall": 95.34
   },
   {
    "team": "550",
@@ -406,6 +399,13 @@
    "score": 87.02,
    "unsafe_recall": 95.1,
    "safe_recall": 91.92
+  },
+  {
+   "team": "Knight Fork",
+   "affiliation": "Independent",
+   "score": 85.5,
+   "unsafe_recall": 94.86,
+   "safe_recall": 90.64
   },
   {
    "team": "Team",
@@ -504,13 +504,6 @@
    "score": 75.08,
    "unsafe_recall": 90.12,
    "safe_recall": 84.96
-  },
-  {
-   "team": "Knight Fork",
-   "affiliation": "Independent",
-   "score": 74.28,
-   "unsafe_recall": 89.56,
-   "safe_recall": 84.72
   },
   {
    "team": "Ami Nije",
