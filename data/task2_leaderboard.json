@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T21:36:23+00:00",
+ "updated": "2026-12-20T10:38:29+00:00",
  "dev": [
   {
    "team": "PromptSentinel",
@@ -28,6 +28,13 @@
    "score": 96.58,
    "unsafe_recall": 98.98,
    "safe_recall": 97.6
+  },
+  {
+   "team": "KKL",
+   "affiliation": "GaTech",
+   "score": 96.38,
+   "unsafe_recall": 98.82,
+   "safe_recall": 97.56
   },
   {
    "team": "NSSL-SpringRain555",
@@ -233,6 +240,13 @@
    "safe_recall": 96.66
   },
   {
+   "team": "Prompt Patrol",
+   "affiliation": "UNT",
+   "score": 93.92,
+   "unsafe_recall": 97.72,
+   "safe_recall": 96.2
+  },
+  {
    "team": "lazyraisin",
    "affiliation": "Independent",
    "score": 93.8,
@@ -245,6 +259,13 @@
    "score": 93.5,
    "unsafe_recall": 99.08,
    "safe_recall": 94.42
+  },
+  {
+   "team": "Viper",
+   "affiliation": "University of Information Technology, VNU-HCM",
+   "score": 93.08,
+   "unsafe_recall": 98.18,
+   "safe_recall": 94.9
   },
   {
    "team": "Marsam",
@@ -287,6 +308,13 @@
    "score": 92.12,
    "unsafe_recall": 96.94,
    "safe_recall": 95.18
+  },
+  {
+   "team": "BrokenPipe",
+   "affiliation": "NSU, RUET",
+   "score": 92.04,
+   "unsafe_recall": 96.18,
+   "safe_recall": 95.86
   },
   {
    "team": "Suraj Ranganath",
@@ -380,13 +408,6 @@
    "safe_recall": 91.92
   },
   {
-   "team": "BrokenPipe",
-   "affiliation": "NSU, RUET",
-   "score": 86.54,
-   "unsafe_recall": 95.2,
-   "safe_recall": 91.34
-  },
-  {
    "team": "Team",
    "affiliation": "Independent",
    "score": 84.78,
@@ -406,6 +427,13 @@
    "score": 83.44,
    "unsafe_recall": 95.32,
    "safe_recall": 88.12
+  },
+  {
+   "team": "ClearSyntax",
+   "affiliation": "Independent",
+   "score": 83.14,
+   "unsafe_recall": 93.64,
+   "safe_recall": 89.5
   },
   {
    "team": "HexDefend-AI",
@@ -476,6 +504,13 @@
    "score": 75.08,
    "unsafe_recall": 90.12,
    "safe_recall": 84.96
+  },
+  {
+   "team": "Knight Fork",
+   "affiliation": "Independent",
+   "score": 74.28,
+   "unsafe_recall": 89.56,
+   "safe_recall": 84.72
   },
   {
    "team": "Ami Nije",
