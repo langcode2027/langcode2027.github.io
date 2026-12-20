@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T21:36:23+00:00",
+ "updated": "2026-12-20T10:31:10+00:00",
  "dev": [
   {
    "team": "ctree4113",
@@ -29,6 +29,11 @@
   {
    "team": "fallen_angels",
    "affiliation": "N/A",
+   "score": 99.6
+  },
+  {
+   "team": "Niharika Rao",
+   "affiliation": "Independent Researcher",
    "score": 99.6
   },
   {
@@ -110,11 +115,6 @@
    "team": "LangFusion_NAM",
    "affiliation": "IUBAT",
    "score": 68.6
-  },
-  {
-   "team": "Niharika Rao",
-   "affiliation": "Independent Researcher",
-   "score": 64.8
   },
   {
    "team": "quantum_quest",
