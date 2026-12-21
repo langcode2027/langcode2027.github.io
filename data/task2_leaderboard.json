@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-21T12:44:40+00:00",
+ "updated": "2026-12-21T21:35:59+00:00",
  "dev": [
+  {
+   "team": "NPGL",
+   "affiliation": "University of Information Technology, VNU-HCM",
+   "score": 96.96,
+   "unsafe_recall": 99.12,
+   "safe_recall": 97.84
+  },
   {
    "team": "PromptSentinel",
    "affiliation": "Brac University",
@@ -25,16 +32,16 @@
   {
    "team": "KKL",
    "affiliation": "GaTech",
-   "score": 96.58,
-   "unsafe_recall": 98.98,
-   "safe_recall": 97.6
+   "score": 96.64,
+   "unsafe_recall": 98.96,
+   "safe_recall": 97.68
   },
   {
-   "team": "KKL",
-   "affiliation": "GaTech",
+   "team": "CUET_AL_Masaar",
+   "affiliation": "CUET",
    "score": 96.38,
-   "unsafe_recall": 98.82,
-   "safe_recall": 97.56
+   "unsafe_recall": 98.72,
+   "safe_recall": 97.66
   },
   {
    "team": "NSSL-SpringRain555",
@@ -58,13 +65,6 @@
    "safe_recall": 97.58
   },
   {
-   "team": "NPGL",
-   "affiliation": "University of Information Technology, VNU-HCM",
-   "score": 95.96,
-   "unsafe_recall": 98.8,
-   "safe_recall": 97.16
-  },
-  {
    "team": "zehan",
    "affiliation": "SEU",
    "score": 95.96,
@@ -72,18 +72,18 @@
    "safe_recall": 97.26
   },
   {
-   "team": "Viper",
-   "affiliation": "University of Information Technology, VNU-HCM",
-   "score": 95.94,
-   "unsafe_recall": 98.28,
-   "safe_recall": 97.66
-  },
-  {
    "team": "Tamsal",
    "affiliation": "Independent",
    "score": 95.88,
    "unsafe_recall": 98.66,
    "safe_recall": 97.22
+  },
+  {
+   "team": "Viper",
+   "affiliation": "University of Information Technology, VNU-HCM",
+   "score": 95.88,
+   "unsafe_recall": 98.28,
+   "safe_recall": 97.6
   },
   {
    "team": "Aditya Reddy",
@@ -154,13 +154,6 @@
    "score": 95.3,
    "unsafe_recall": 98.6,
    "safe_recall": 96.7
-  },
-  {
-   "team": "CUET_AL_Masaar",
-   "affiliation": "CUET",
-   "score": 95.2,
-   "unsafe_recall": 97.8,
-   "safe_recall": 97.4
   },
   {
    "team": "FAGJ",
@@ -268,11 +261,25 @@
    "safe_recall": 96.12
   },
   {
+   "team": "mukti",
+   "affiliation": "uiu",
+   "score": 92.98,
+   "unsafe_recall": 98.04,
+   "safe_recall": 94.94
+  },
+  {
    "team": "Marsam",
    "affiliation": "University of Scholars",
    "score": 92.8,
    "unsafe_recall": 97.3,
    "safe_recall": 95.5
+  },
+  {
+   "team": "Ariyan",
+   "affiliation": "KUET",
+   "score": 92.74,
+   "unsafe_recall": 97.0,
+   "safe_recall": 95.74
   },
   {
    "team": "Team_Nit",
@@ -287,13 +294,6 @@
    "score": 92.24,
    "unsafe_recall": 96.8,
    "safe_recall": 95.44
-  },
-  {
-   "team": "Ariyan",
-   "affiliation": "KUET",
-   "score": 92.24,
-   "unsafe_recall": 96.52,
-   "safe_recall": 95.72
   },
   {
    "team": "Sedan Group",
@@ -345,13 +345,6 @@
    "safe_recall": 93.86
   },
   {
-   "team": "mukti",
-   "affiliation": "uiu",
-   "score": 90.48,
-   "unsafe_recall": 96.46,
-   "safe_recall": 94.02
-  },
-  {
    "team": "SOLID",
    "affiliation": "IUBAT - International University of Business Agriculture and Technology",
    "score": 90.1,
@@ -380,6 +373,13 @@
    "safe_recall": 93.92
   },
   {
+   "team": "KAI2",
+   "affiliation": "UMBC",
+   "score": 89.04,
+   "unsafe_recall": 96.3,
+   "safe_recall": 92.74
+  },
+  {
    "team": "RaRa_IUBAT",
    "affiliation": "International University of Business Agriculture and Technology (IUBAT)",
    "score": 88.02,
@@ -406,13 +406,6 @@
    "score": 87.02,
    "unsafe_recall": 95.1,
    "safe_recall": 91.92
-  },
-  {
-   "team": "KAI2",
-   "affiliation": "UMBC",
-   "score": 86.78,
-   "unsafe_recall": 96.62,
-   "safe_recall": 90.16
   },
   {
    "team": "Knight Fork",
