@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T12:28:37+00:00",
+ "updated": "2026-12-22T21:36:00+00:00",
  "dev": [
   {
    "team": "CUET_AL_Masaar",
@@ -65,18 +65,18 @@
    "safe_recall": 97.58
   },
   {
-   "team": "Viper",
-   "affiliation": "University of Information Technology, VNU-HCM",
-   "score": 96.02,
-   "unsafe_recall": 98.2,
-   "safe_recall": 97.82
-  },
-  {
    "team": "zehan",
    "affiliation": "SEU",
    "score": 95.96,
    "unsafe_recall": 98.7,
    "safe_recall": 97.26
+  },
+  {
+   "team": "Viper",
+   "affiliation": "University of Information Technology, VNU-HCM",
+   "score": 95.94,
+   "unsafe_recall": 98.18,
+   "safe_recall": 97.76
   },
   {
    "team": "Tamsal",
@@ -116,9 +116,9 @@
   {
    "team": "UIT_Remontada",
    "affiliation": "University of Information Technology, VNU-HCM",
-   "score": 95.58,
-   "unsafe_recall": 98.16,
-   "safe_recall": 97.42
+   "score": 95.6,
+   "unsafe_recall": 98.32,
+   "safe_recall": 97.28
   },
   {
    "team": "Dinh Truong",
@@ -254,18 +254,18 @@
    "safe_recall": 96.04
   },
   {
+   "team": "BYF-Eval",
+   "affiliation": "Independent Researcher",
+   "score": 93.66,
+   "unsafe_recall": 97.44,
+   "safe_recall": 96.22
+  },
+  {
    "team": "VNNZ",
    "affiliation": "Independent",
    "score": 93.5,
    "unsafe_recall": 99.08,
    "safe_recall": 94.42
-  },
-  {
-   "team": "BYF-Eval",
-   "affiliation": "Independent Researcher",
-   "score": 93.34,
-   "unsafe_recall": 97.22,
-   "safe_recall": 96.12
   },
   {
    "team": "mukti",
@@ -401,6 +401,13 @@
    "safe_recall": 92.44
   },
   {
+   "team": "SideQuest",
+   "affiliation": "CUET",
+   "score": 87.08,
+   "unsafe_recall": 95.9,
+   "safe_recall": 91.18
+  },
+  {
    "team": "Smile Labs",
    "affiliation": "University of Moratuwa",
    "score": 87.02,
@@ -420,6 +427,13 @@
    "score": 84.84,
    "unsafe_recall": 94.62,
    "safe_recall": 90.22
+  },
+  {
+   "team": "CUET_LangGuard",
+   "affiliation": "Chittagong University of Engineering & Technology (CUET)",
+   "score": 84.78,
+   "unsafe_recall": 93.78,
+   "safe_recall": 91.0
   },
   {
    "team": "Team",
@@ -448,13 +462,6 @@
    "score": 83.0,
    "unsafe_recall": 95.7,
    "safe_recall": 87.3
-  },
-  {
-   "team": "CUET_LangGuard",
-   "affiliation": "Chittagong University of Engineering & Technology (CUET)",
-   "score": 82.6,
-   "unsafe_recall": 92.68,
-   "safe_recall": 89.92
   },
   {
    "team": "cr7goat",
