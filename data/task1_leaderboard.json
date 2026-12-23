@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T21:36:00+00:00",
+ "updated": "2026-12-23T11:56:12+00:00",
  "dev": [
   {
    "team": "ctree4113",
@@ -107,11 +107,6 @@
    "score": 92.8
   },
   {
-   "team": "zwei4tai",
-   "affiliation": "up,nrc",
-   "score": 84.8
-  },
-  {
    "team": "Tarajuvva",
    "affiliation": "Independent",
    "score": 70.2
@@ -127,6 +122,11 @@
    "score": 60.0
   },
   {
+   "team": "zwei4tai",
+   "affiliation": "up, ncr",
+   "score": 52.2
+  },
+  {
    "team": "IIT Patna",
    "affiliation": "AI Inference Engineer",
    "score": 43.8
@@ -135,6 +135,11 @@
    "team": "Team Albatross",
    "affiliation": "IIUC",
    "score": 38.6
+  },
+  {
+   "team": "Knight Fork",
+   "affiliation": "Independent",
+   "score": 37.0
   },
   {
    "team": "JFO",
