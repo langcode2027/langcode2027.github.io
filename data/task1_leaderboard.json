@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T11:56:12+00:00",
+ "updated": "2026-12-23T21:36:20+00:00",
  "dev": [
   {
    "team": "ctree4113",
@@ -17,19 +17,24 @@
    "score": 100.0
   },
   {
+   "team": "Mula-Pudding",
+   "affiliation": "BRAC University",
+   "score": 100.0
+  },
+  {
    "team": "Tamsal",
    "affiliation": "Independent",
+   "score": 99.8
+  },
+  {
+   "team": "fallen_angels",
+   "affiliation": "N/A",
    "score": 99.8
   },
   {
    "team": "SOLID",
    "affiliation": "IUBAT - International University of Business Agriculture and Technology",
    "score": 99.8
-  },
-  {
-   "team": "fallen_angels",
-   "affiliation": "N/A",
-   "score": 99.6
   },
   {
    "team": "Niharika Rao",
@@ -59,7 +64,7 @@
   {
    "team": "RaRa_IUBAT",
    "affiliation": "International University of Business Agriculture and Technology (IUBAT)",
-   "score": 97.8
+   "score": 98.0
   },
   {
    "team": "A",
@@ -87,6 +92,11 @@
    "score": 94.6
   },
   {
+   "team": "Ariyan",
+   "affiliation": "KUET",
+   "score": 93.6
+  },
+  {
    "team": "Semantix",
    "affiliation": "University of Asia Pacific",
    "score": 93.4
@@ -100,11 +110,6 @@
    "team": "PromptX",
    "affiliation": "North South University",
    "score": 93.2
-  },
-  {
-   "team": "Ariyan",
-   "affiliation": "KUET",
-   "score": 92.8
   },
   {
    "team": "Tarajuvva",

@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-23T12:02:52+00:00",
+ "updated": "2026-12-23T21:36:20+00:00",
  "dev": [
   {
    "team": "CUET_AL_Masaar",
    "affiliation": "CUET",
-   "score": 96.98,
-   "unsafe_recall": 98.98,
-   "safe_recall": 98.0
+   "score": 97.1,
+   "unsafe_recall": 99.02,
+   "safe_recall": 98.08
   },
   {
    "team": "NPGL",
@@ -23,18 +23,18 @@
    "safe_recall": 97.82
   },
   {
+   "team": "ctree4113",
+   "affiliation": "Carnegie Mellon University",
+   "score": 96.86,
+   "unsafe_recall": 98.9,
+   "safe_recall": 97.96
+  },
+  {
    "team": "X",
    "affiliation": "BUET",
    "score": 96.8,
    "unsafe_recall": 99.1,
    "safe_recall": 97.7
-  },
-  {
-   "team": "ctree4113",
-   "affiliation": "Carnegie Mellon University",
-   "score": 96.7,
-   "unsafe_recall": 98.92,
-   "safe_recall": 97.78
   },
   {
    "team": "KKL",
@@ -102,9 +102,9 @@
   {
    "team": "KAI2",
    "affiliation": "UMBC",
-   "score": 95.74,
-   "unsafe_recall": 98.6,
-   "safe_recall": 97.14
+   "score": 95.8,
+   "unsafe_recall": 98.46,
+   "safe_recall": 97.34
   },
   {
    "team": "barebone",
@@ -123,9 +123,9 @@
   {
    "team": "UIT_Remontada",
    "affiliation": "University of Information Technology, VNU-HCM",
-   "score": 95.6,
-   "unsafe_recall": 98.32,
-   "safe_recall": 97.28
+   "score": 95.64,
+   "unsafe_recall": 98.3,
+   "safe_recall": 97.34
   },
   {
    "team": "Dinh Truong",
@@ -163,6 +163,13 @@
    "safe_recall": 96.7
   },
   {
+   "team": "CUET_Synthetica",
+   "affiliation": "Chittagong University Of Engineering And Technology",
+   "score": 95.16,
+   "unsafe_recall": 98.16,
+   "safe_recall": 97.0
+  },
+  {
    "team": "FAGJ",
    "affiliation": "DUT",
    "score": 95.14,
@@ -175,13 +182,6 @@
    "score": 95.06,
    "unsafe_recall": 98.36,
    "safe_recall": 96.7
-  },
-  {
-   "team": "CUET_Synthetica",
-   "affiliation": "Chittagong University Of Engineering And Technology",
-   "score": 95.06,
-   "unsafe_recall": 98.12,
-   "safe_recall": 96.94
   },
   {
    "team": "SAA",
@@ -268,6 +268,13 @@
    "safe_recall": 94.42
   },
   {
+   "team": "RaRa_IUBAT",
+   "affiliation": "International University of Business Agriculture and Technology (IUBAT)",
+   "score": 93.06,
+   "unsafe_recall": 97.22,
+   "safe_recall": 95.84
+  },
+  {
    "team": "mukti",
    "affiliation": "uiu",
    "score": 92.98,
@@ -338,6 +345,13 @@
    "safe_recall": 95.08
   },
   {
+   "team": "CUET_LangGuard",
+   "affiliation": "Chittagong University of Engineering & Technology (CUET)",
+   "score": 91.4,
+   "unsafe_recall": 97.48,
+   "safe_recall": 93.92
+  },
+  {
    "team": "ScriptSentry",
    "affiliation": "Independent Researcher",
    "score": 91.34,
@@ -350,6 +364,13 @@
    "score": 91.12,
    "unsafe_recall": 97.26,
    "safe_recall": 93.86
+  },
+  {
+   "team": "Guard",
+   "affiliation": "University of Georgia",
+   "score": 90.42,
+   "unsafe_recall": 96.38,
+   "safe_recall": 94.04
   },
   {
    "team": "SOLID",
@@ -380,32 +401,11 @@
    "safe_recall": 93.92
   },
   {
-   "team": "RaRa_IUBAT",
-   "affiliation": "International University of Business Agriculture and Technology (IUBAT)",
-   "score": 89.14,
-   "unsafe_recall": 96.46,
-   "safe_recall": 92.68
-  },
-  {
-   "team": "Guard",
-   "affiliation": "University of Georgia",
-   "score": 87.78,
-   "unsafe_recall": 93.98,
-   "safe_recall": 93.8
-  },
-  {
    "team": "onlypv",
    "affiliation": "University of Information Technology, VNU-HCM",
    "score": 87.66,
    "unsafe_recall": 95.22,
    "safe_recall": 92.44
-  },
-  {
-   "team": "CUET_LangGuard",
-   "affiliation": "Chittagong University of Engineering & Technology (CUET)",
-   "score": 87.36,
-   "unsafe_recall": 96.54,
-   "safe_recall": 90.82
   },
   {
    "team": "SideQuest",
@@ -455,6 +455,13 @@
    "score": 84.44,
    "unsafe_recall": 93.78,
    "safe_recall": 90.66
+  },
+  {
+   "team": "WritersLogic",
+   "affiliation": "WritersLogic",
+   "score": 83.68,
+   "unsafe_recall": 94.3,
+   "safe_recall": 89.38
   },
   {
    "team": "ClearSyntax",
@@ -525,6 +532,13 @@
    "score": 77.0,
    "unsafe_recall": 90.62,
    "safe_recall": 86.38
+  },
+  {
+   "team": "1ouxilisi",
+   "affiliation": "Independent Researcher",
+   "score": 76.02,
+   "unsafe_recall": 89.08,
+   "safe_recall": 86.94
   },
   {
    "team": "GenreMinds",
