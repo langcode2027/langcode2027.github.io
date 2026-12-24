@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T12:11:45+00:00",
+ "updated": "2026-12-24T21:36:12+00:00",
  "dev": [
   {
    "team": "cr7goat",
@@ -32,9 +32,9 @@
   {
    "team": "ctree4113",
    "affiliation": "Carnegie Mellon University",
-   "score": 96.86,
+   "score": 96.82,
    "unsafe_recall": 98.9,
-   "safe_recall": 97.96
+   "safe_recall": 97.92
   },
   {
    "team": "X",
@@ -51,6 +51,13 @@
    "safe_recall": 97.68
   },
   {
+   "team": "Viper",
+   "affiliation": "University of Information Technology, VNU-HCM",
+   "score": 96.52,
+   "unsafe_recall": 98.6,
+   "safe_recall": 97.92
+  },
+  {
    "team": "NSSL-SpringRain555",
    "affiliation": "National Chung Cheng University",
    "score": 96.32,
@@ -58,18 +65,18 @@
    "safe_recall": 97.34
   },
   {
-   "team": "Viper",
-   "affiliation": "University of Information Technology, VNU-HCM",
-   "score": 96.2,
-   "unsafe_recall": 98.28,
-   "safe_recall": 97.92
-  },
-  {
    "team": "Wings of Freedom",
    "affiliation": "University of Alberta",
    "score": 96.14,
    "unsafe_recall": 98.44,
    "safe_recall": 97.7
+  },
+  {
+   "team": "KAI2",
+   "affiliation": "UMBC",
+   "score": 96.04,
+   "unsafe_recall": 98.62,
+   "safe_recall": 97.42
   },
   {
    "team": "MeovvRIN",
@@ -91,13 +98,6 @@
    "score": 95.88,
    "unsafe_recall": 98.66,
    "safe_recall": 97.22
-  },
-  {
-   "team": "KAI2",
-   "affiliation": "UMBC",
-   "score": 95.88,
-   "unsafe_recall": 98.56,
-   "safe_recall": 97.32
   },
   {
    "team": "Aditya Reddy",
@@ -186,9 +186,9 @@
   {
    "team": "Kabir Raj Singh",
    "affiliation": "Independent Researcher",
-   "score": 95.06,
-   "unsafe_recall": 98.36,
-   "safe_recall": 96.7
+   "score": 95.08,
+   "unsafe_recall": 98.3,
+   "safe_recall": 96.78
   },
   {
    "team": "SAA",
@@ -226,6 +226,20 @@
    "safe_recall": 96.32
   },
   {
+   "team": "RaRa_IUBAT",
+   "affiliation": "International University of Business Agriculture and Technology (IUBAT)",
+   "score": 94.58,
+   "unsafe_recall": 98.06,
+   "safe_recall": 96.52
+  },
+  {
+   "team": "BYF-Eval",
+   "affiliation": "Independent Researcher",
+   "score": 94.54,
+   "unsafe_recall": 97.9,
+   "safe_recall": 96.64
+  },
+  {
    "team": "Null Hypothesis",
    "affiliation": "KUET",
    "score": 94.44,
@@ -254,13 +268,6 @@
    "safe_recall": 96.56
   },
   {
-   "team": "RaRa_IUBAT",
-   "affiliation": "International University of Business Agriculture and Technology (IUBAT)",
-   "score": 94.32,
-   "unsafe_recall": 97.8,
-   "safe_recall": 96.52
-  },
-  {
    "team": "NAISI-A",
    "affiliation": "NAISI",
    "score": 94.18,
@@ -275,11 +282,11 @@
    "safe_recall": 96.04
   },
   {
-   "team": "BYF-Eval",
-   "affiliation": "Independent Researcher",
-   "score": 93.66,
-   "unsafe_recall": 97.44,
-   "safe_recall": 96.22
+   "team": "Ariyan",
+   "affiliation": "KUET",
+   "score": 93.54,
+   "unsafe_recall": 97.04,
+   "safe_recall": 96.5
   },
   {
    "team": "VNNZ",
@@ -322,13 +329,6 @@
    "score": 92.78,
    "unsafe_recall": 97.18,
    "safe_recall": 95.6
-  },
-  {
-   "team": "Ariyan",
-   "affiliation": "KUET",
-   "score": 92.74,
-   "unsafe_recall": 97.0,
-   "safe_recall": 95.74
   },
   {
    "team": "Team_Nit",
@@ -445,9 +445,16 @@
   {
    "team": "1ouxilisi",
    "affiliation": "Independent",
-   "score": 85.72,
-   "unsafe_recall": 93.52,
-   "safe_recall": 92.2
+   "score": 85.66,
+   "unsafe_recall": 93.5,
+   "safe_recall": 92.16
+  },
+  {
+   "team": "CyberAgent",
+   "affiliation": "Aston University, United Kingdom",
+   "score": 85.54,
+   "unsafe_recall": 95.8,
+   "safe_recall": 89.74
   },
   {
    "team": "Knight Fork",
@@ -476,6 +483,13 @@
    "score": 84.44,
    "unsafe_recall": 93.78,
    "safe_recall": 90.66
+  },
+  {
+   "team": ".",
+   "affiliation": ".",
+   "score": 84.22,
+   "unsafe_recall": 95.56,
+   "safe_recall": 88.66
   },
   {
    "team": "WritersLogic",
@@ -520,13 +534,6 @@
    "safe_recall": 87.94
   },
   {
-   "team": "hihi",
-   "affiliation": "uit",
-   "score": 80.34,
-   "unsafe_recall": 98.46,
-   "safe_recall": 81.88
-  },
-  {
    "team": "Team Albatross",
    "affiliation": "IIUC",
    "score": 80.22,
@@ -539,13 +546,6 @@
    "score": 79.02,
    "unsafe_recall": 94.46,
    "safe_recall": 84.56
-  },
-  {
-   "team": "CyberAgent",
-   "affiliation": "Aston University, United Kingdom",
-   "score": 78.82,
-   "unsafe_recall": 91.9,
-   "safe_recall": 86.92
   },
   {
    "team": "neikun",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T12:01:34+00:00",
+ "updated": "2026-12-24T21:36:12+00:00",
  "dev": [
   {
    "team": "ctree4113",
@@ -52,6 +52,11 @@
    "score": 99.0
   },
   {
+   "team": "RaRa_IUBAT",
+   "affiliation": "International University of Business Agriculture and Technology (IUBAT)",
+   "score": 98.4
+  },
+  {
    "team": "Hypertuner",
    "affiliation": "IUBAT - International University of Business Agriculture and Technology",
    "score": 98.0
@@ -59,11 +64,6 @@
   {
    "team": "StrongWomen",
    "affiliation": "University of Information Technology, VNU-HCM",
-   "score": 98.0
-  },
-  {
-   "team": "RaRa_IUBAT",
-   "affiliation": "International University of Business Agriculture and Technology (IUBAT)",
    "score": 98.0
   },
   {
@@ -94,7 +94,7 @@
   {
    "team": "Ariyan",
    "affiliation": "KUET",
-   "score": 93.6
+   "score": 93.8
   },
   {
    "team": "Semantix",
@@ -130,6 +130,11 @@
    "team": "zwei4tai",
    "affiliation": "up, ncr",
    "score": 52.2
+  },
+  {
+   "team": "Triple M",
+   "affiliation": "KUET",
+   "score": 46.0
   },
   {
    "team": "IIT Patna",
