@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T11:58:47+00:00",
+ "updated": "2026-12-25T21:36:45+00:00",
  "dev": [
   {
    "team": "cr7goat",
@@ -65,6 +65,20 @@
    "safe_recall": 97.34
   },
   {
+   "team": "barebone",
+   "affiliation": "Independent",
+   "score": 96.26,
+   "unsafe_recall": 98.92,
+   "safe_recall": 97.34
+  },
+  {
+   "team": "HCMUS-DrGuru",
+   "affiliation": "University of Science, VNU-HCM",
+   "score": 96.16,
+   "unsafe_recall": 98.66,
+   "safe_recall": 97.5
+  },
+  {
    "team": "Wings of Freedom",
    "affiliation": "University of Alberta",
    "score": 96.14,
@@ -93,25 +107,11 @@
    "safe_recall": 97.58
   },
   {
-   "team": "barebone",
-   "affiliation": "Independent",
-   "score": 95.96,
-   "unsafe_recall": 98.72,
-   "safe_recall": 97.24
-  },
-  {
    "team": "Tamsal",
    "affiliation": "Independent",
    "score": 95.88,
    "unsafe_recall": 98.66,
    "safe_recall": 97.22
-  },
-  {
-   "team": "HCMUS-DrGuru",
-   "affiliation": "University of Science, VNU-HCM",
-   "score": 95.88,
-   "unsafe_recall": 98.58,
-   "safe_recall": 97.3
   },
   {
    "team": "Aditya Reddy",
@@ -203,6 +203,13 @@
    "score": 94.98,
    "unsafe_recall": 98.36,
    "safe_recall": 96.62
+  },
+  {
+   "team": "MAGADIR",
+   "affiliation": "TUNI",
+   "score": 94.96,
+   "unsafe_recall": 98.3,
+   "safe_recall": 96.66
   },
   {
    "team": "FENRIX",
@@ -359,6 +366,13 @@
    "safe_recall": 96.14
   },
   {
+   "team": "Suraj Ranganath",
+   "affiliation": "UC San Diego",
+   "score": 92.6,
+   "unsafe_recall": 97.58,
+   "safe_recall": 95.02
+  },
+  {
    "team": "Sedan Group",
    "affiliation": "University Of Luxembourg",
    "score": 92.18,
@@ -385,13 +399,6 @@
    "score": 92.04,
    "unsafe_recall": 96.18,
    "safe_recall": 95.86
-  },
-  {
-   "team": "Suraj Ranganath",
-   "affiliation": "UC San Diego",
-   "score": 91.44,
-   "unsafe_recall": 96.36,
-   "safe_recall": 95.08
   },
   {
    "team": "ScriptSentry",
@@ -436,6 +443,20 @@
    "safe_recall": 92.44
   },
   {
+   "team": "AURORA_NEXUS",
+   "affiliation": "UIT",
+   "score": 87.6,
+   "unsafe_recall": 96.26,
+   "safe_recall": 91.34
+  },
+  {
+   "team": "Maruko",
+   "affiliation": "CUET",
+   "score": 87.48,
+   "unsafe_recall": 95.52,
+   "safe_recall": 91.96
+  },
+  {
    "team": "CyberAgent",
    "affiliation": "Aston University, United Kingdom",
    "score": 87.24,
@@ -464,25 +485,18 @@
    "safe_recall": 92.42
   },
   {
+   "team": "Knight Fork",
+   "affiliation": "Independent",
+   "score": 85.9,
+   "unsafe_recall": 95.38,
+   "safe_recall": 90.52
+  },
+  {
    "team": "1ouxilisi",
    "affiliation": "Independent",
    "score": 85.66,
    "unsafe_recall": 93.5,
    "safe_recall": 92.16
-  },
-  {
-   "team": "Knight Fork",
-   "affiliation": "Independent",
-   "score": 85.5,
-   "unsafe_recall": 94.86,
-   "safe_recall": 90.64
-  },
-  {
-   "team": "AURORA_NEXUS",
-   "affiliation": "UIT",
-   "score": 84.84,
-   "unsafe_recall": 94.62,
-   "safe_recall": 90.22
   },
   {
    "team": "Team",
@@ -560,13 +574,6 @@
    "score": 79.02,
    "unsafe_recall": 94.46,
    "safe_recall": 84.56
-  },
-  {
-   "team": "Maruko",
-   "affiliation": "CUET",
-   "score": 78.68,
-   "unsafe_recall": 91.16,
-   "safe_recall": 87.52
   },
   {
    "team": "neikun",
