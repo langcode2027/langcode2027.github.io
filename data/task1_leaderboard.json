@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T11:22:52+00:00",
+ "updated": "2026-12-26T21:36:51+00:00",
  "dev": [
   {
    "team": "ctree4113",
@@ -142,6 +142,11 @@
    "score": 52.2
   },
   {
+   "team": "Knight Fork",
+   "affiliation": "Independent",
+   "score": 47.2
+  },
+  {
    "team": "Yukti",
    "affiliation": "Birmingham City University",
    "score": 46.6
@@ -155,11 +160,6 @@
    "team": "Team Albatross",
    "affiliation": "IIUC",
    "score": 38.6
-  },
-  {
-   "team": "Knight Fork",
-   "affiliation": "Independent",
-   "score": 37.0
   },
   {
    "team": "JFO",

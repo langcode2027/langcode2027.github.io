@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T11:30:03+00:00",
+ "updated": "2026-12-26T21:36:51+00:00",
  "dev": [
   {
    "team": "cr7goat",
@@ -42,6 +42,13 @@
    "score": 96.8,
    "unsafe_recall": 99.1,
    "safe_recall": 97.7
+  },
+  {
+   "team": "MAGADIR",
+   "affiliation": "TUNI",
+   "score": 96.66,
+   "unsafe_recall": 98.92,
+   "safe_recall": 97.74
   },
   {
    "team": "KKL",
@@ -149,13 +156,6 @@
    "safe_recall": 97.32
   },
   {
-   "team": "MAGADIR",
-   "affiliation": "TUNI",
-   "score": 95.5,
-   "unsafe_recall": 98.32,
-   "safe_recall": 97.18
-  },
-  {
    "team": "Zehan",
    "affiliation": "SEU",
    "score": 95.4,
@@ -168,6 +168,13 @@
    "score": 95.4,
    "unsafe_recall": 98.16,
    "safe_recall": 97.24
+  },
+  {
+   "team": "FAGJ",
+   "affiliation": "DUT",
+   "score": 95.4,
+   "unsafe_recall": 98.1,
+   "safe_recall": 97.3
   },
   {
    "team": "BUPTer",
@@ -186,9 +193,9 @@
   {
    "team": "Kabir Raj Singh",
    "affiliation": "Independent Researcher",
-   "score": 95.28,
-   "unsafe_recall": 98.14,
-   "safe_recall": 97.14
+   "score": 95.26,
+   "unsafe_recall": 98.26,
+   "safe_recall": 97.0
   },
   {
    "team": "CUET_Synthetica",
@@ -196,13 +203,6 @@
    "score": 95.16,
    "unsafe_recall": 98.16,
    "safe_recall": 97.0
-  },
-  {
-   "team": "FAGJ",
-   "affiliation": "DUT",
-   "score": 95.14,
-   "unsafe_recall": 98.06,
-   "safe_recall": 97.08
   },
   {
    "team": "SAA",
@@ -240,6 +240,13 @@
    "safe_recall": 96.96
   },
   {
+   "team": "BYF-Eval",
+   "affiliation": "Independent Researcher",
+   "score": 94.78,
+   "unsafe_recall": 98.06,
+   "safe_recall": 96.72
+  },
+  {
    "team": "NAISI-A",
    "affiliation": "NAISI",
    "score": 94.78,
@@ -259,13 +266,6 @@
    "score": 94.72,
    "unsafe_recall": 98.02,
    "safe_recall": 96.7
-  },
-  {
-   "team": "BYF-Eval",
-   "affiliation": "Independent Researcher",
-   "score": 94.54,
-   "unsafe_recall": 97.9,
-   "safe_recall": 96.64
   },
   {
    "team": "Wellness",
@@ -303,6 +303,13 @@
    "safe_recall": 96.56
   },
   {
+   "team": "Guard",
+   "affiliation": "University of Georgia",
+   "score": 93.98,
+   "unsafe_recall": 97.94,
+   "safe_recall": 96.04
+  },
+  {
    "team": "SafeCode",
    "affiliation": "University of North Texas",
    "score": 93.92,
@@ -336,13 +343,6 @@
    "score": 93.5,
    "unsafe_recall": 99.08,
    "safe_recall": 94.42
-  },
-  {
-   "team": "Guard",
-   "affiliation": "University of Georgia",
-   "score": 93.12,
-   "unsafe_recall": 97.6,
-   "safe_recall": 95.52
   },
   {
    "team": "mukti",
@@ -609,6 +609,13 @@
    "score": 74.64,
    "unsafe_recall": 91.02,
    "safe_recall": 83.62
+  },
+  {
+   "team": "latent-detection",
+   "affiliation": "Independent Researcher",
+   "score": 74.32,
+   "unsafe_recall": 94.32,
+   "safe_recall": 80.0
   },
   {
    "team": "Ami Nije",
