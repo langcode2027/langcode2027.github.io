@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T21:36:45+00:00",
+ "updated": "2026-12-26T11:30:03+00:00",
  "dev": [
   {
    "team": "cr7goat",
@@ -65,6 +65,13 @@
    "safe_recall": 97.34
   },
   {
+   "team": "HCMUS-DrGuru",
+   "affiliation": "University of Science, VNU-HCM",
+   "score": 96.3,
+   "unsafe_recall": 98.66,
+   "safe_recall": 97.64
+  },
+  {
    "team": "barebone",
    "affiliation": "Independent",
    "score": 96.26,
@@ -72,8 +79,8 @@
    "safe_recall": 97.34
   },
   {
-   "team": "HCMUS-DrGuru",
-   "affiliation": "University of Science, VNU-HCM",
+   "team": "KAI2",
+   "affiliation": "UMBC",
    "score": 96.16,
    "unsafe_recall": 98.66,
    "safe_recall": 97.5
@@ -84,13 +91,6 @@
    "score": 96.14,
    "unsafe_recall": 98.44,
    "safe_recall": 97.7
-  },
-  {
-   "team": "KAI2",
-   "affiliation": "UMBC",
-   "score": 96.06,
-   "unsafe_recall": 98.62,
-   "safe_recall": 97.44
   },
   {
    "team": "MeovvRIN",
@@ -149,6 +149,13 @@
    "safe_recall": 97.32
   },
   {
+   "team": "MAGADIR",
+   "affiliation": "TUNI",
+   "score": 95.5,
+   "unsafe_recall": 98.32,
+   "safe_recall": 97.18
+  },
+  {
    "team": "Zehan",
    "affiliation": "SEU",
    "score": 95.4,
@@ -163,11 +170,25 @@
    "safe_recall": 97.24
   },
   {
+   "team": "BUPTer",
+   "affiliation": "Beijing University of Posts and Telecommunications",
+   "score": 95.34,
+   "unsafe_recall": 98.0,
+   "safe_recall": 97.34
+  },
+  {
    "team": "TREDENCE_AICOE",
    "affiliation": "TREDENCE",
    "score": 95.3,
    "unsafe_recall": 98.6,
    "safe_recall": 96.7
+  },
+  {
+   "team": "Kabir Raj Singh",
+   "affiliation": "Independent Researcher",
+   "score": 95.28,
+   "unsafe_recall": 98.14,
+   "safe_recall": 97.14
   },
   {
    "team": "CUET_Synthetica",
@@ -184,13 +205,6 @@
    "safe_recall": 97.08
   },
   {
-   "team": "Kabir Raj Singh",
-   "affiliation": "Independent Researcher",
-   "score": 95.12,
-   "unsafe_recall": 98.24,
-   "safe_recall": 96.88
-  },
-  {
    "team": "SAA",
    "affiliation": "BRAC University",
    "score": 95.04,
@@ -203,13 +217,6 @@
    "score": 94.98,
    "unsafe_recall": 98.36,
    "safe_recall": 96.62
-  },
-  {
-   "team": "MAGADIR",
-   "affiliation": "TUNI",
-   "score": 94.96,
-   "unsafe_recall": 98.3,
-   "safe_recall": 96.66
   },
   {
    "team": "FENRIX",
@@ -247,11 +254,25 @@
    "safe_recall": 96.32
   },
   {
+   "team": "Mula-Pudding",
+   "affiliation": "BRAC University",
+   "score": 94.72,
+   "unsafe_recall": 98.02,
+   "safe_recall": 96.7
+  },
+  {
    "team": "BYF-Eval",
    "affiliation": "Independent Researcher",
    "score": 94.54,
    "unsafe_recall": 97.9,
    "safe_recall": 96.64
+  },
+  {
+   "team": "Wellness",
+   "affiliation": "Independent Researcher",
+   "score": 94.46,
+   "unsafe_recall": 97.64,
+   "safe_recall": 96.82
   },
   {
    "team": "Null Hypothesis",
@@ -282,6 +303,13 @@
    "safe_recall": 96.56
   },
   {
+   "team": "SafeCode",
+   "affiliation": "University of North Texas",
+   "score": 93.92,
+   "unsafe_recall": 97.38,
+   "safe_recall": 96.54
+  },
+  {
    "team": "lazyraisin",
    "affiliation": "Independent",
    "score": 93.8,
@@ -289,11 +317,11 @@
    "safe_recall": 96.04
   },
   {
-   "team": "Mula-Pudding",
-   "affiliation": "BRAC University",
-   "score": 93.66,
-   "unsafe_recall": 97.58,
-   "safe_recall": 96.08
+   "team": "CUET_LangGuard",
+   "affiliation": "Chittagong University of Engineering & Technology (CUET)",
+   "score": 93.64,
+   "unsafe_recall": 97.46,
+   "safe_recall": 96.18
   },
   {
    "team": "Ariyan",
@@ -308,27 +336,6 @@
    "score": 93.5,
    "unsafe_recall": 99.08,
    "safe_recall": 94.42
-  },
-  {
-   "team": "Wellness",
-   "affiliation": "Independent Researcher",
-   "score": 93.4,
-   "unsafe_recall": 96.88,
-   "safe_recall": 96.52
-  },
-  {
-   "team": "CUET_LangGuard",
-   "affiliation": "Chittagong University of Engineering & Technology (CUET)",
-   "score": 93.34,
-   "unsafe_recall": 97.38,
-   "safe_recall": 95.96
-  },
-  {
-   "team": "BUPTer",
-   "affiliation": "Beijing University of Posts and Telecommunications",
-   "score": 93.16,
-   "unsafe_recall": 97.7,
-   "safe_recall": 95.46
   },
   {
    "team": "Guard",
@@ -513,13 +520,6 @@
    "safe_recall": 90.66
   },
   {
-   "team": "SafeCode",
-   "affiliation": "University of North Texas",
-   "score": 84.32,
-   "unsafe_recall": 93.94,
-   "safe_recall": 90.38
-  },
-  {
    "team": ".",
    "affiliation": ".",
    "score": 84.22,
@@ -583,6 +583,13 @@
    "safe_recall": 84.8
   },
   {
+   "team": "AI4PC-Howard University",
+   "affiliation": "Howard University",
+   "score": 77.52,
+   "unsafe_recall": 91.28,
+   "safe_recall": 86.24
+  },
+  {
    "team": "SalahLazz",
    "affiliation": "Independent",
    "score": 77.0,
@@ -595,6 +602,13 @@
    "score": 75.08,
    "unsafe_recall": 90.12,
    "safe_recall": 84.96
+  },
+  {
+   "team": "koshi",
+   "affiliation": "",
+   "score": 74.64,
+   "unsafe_recall": 91.02,
+   "safe_recall": 83.62
   },
   {
    "team": "Ami Nije",
