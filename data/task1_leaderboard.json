@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T21:36:45+00:00",
+ "updated": "2026-12-26T11:22:52+00:00",
  "dev": [
   {
    "team": "ctree4113",
@@ -62,11 +62,6 @@
    "score": 98.0
   },
   {
-   "team": "Triple M",
-   "affiliation": "KUET",
-   "score": 98.0
-  },
-  {
    "team": "StrongWomen",
    "affiliation": "University of Information Technology, VNU-HCM",
    "score": 98.0
@@ -74,6 +69,11 @@
   {
    "team": "Maruko",
    "affiliation": "CUET",
+   "score": 97.8
+  },
+  {
+   "team": "Triple M",
+   "affiliation": "KUET",
    "score": 97.8
   },
   {
@@ -140,6 +140,11 @@
    "team": "zwei4tai",
    "affiliation": "up, ncr",
    "score": 52.2
+  },
+  {
+   "team": "Yukti",
+   "affiliation": "Birmingham City University",
+   "score": 46.6
   },
   {
    "team": "IIT Patna",
