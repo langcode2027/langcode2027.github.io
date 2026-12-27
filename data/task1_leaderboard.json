@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T21:36:51+00:00",
+ "updated": "2026-12-27T11:30:53+00:00",
  "dev": [
   {
    "team": "ctree4113",
@@ -22,6 +22,11 @@
    "score": 100.0
   },
   {
+   "team": "PromptX",
+   "affiliation": "North South University",
+   "score": 100.0
+  },
+  {
    "team": "Tamsal",
    "affiliation": "Independent",
    "score": 99.8
@@ -34,6 +39,11 @@
   {
    "team": "SOLID",
    "affiliation": "IUBAT - International University of Business Agriculture and Technology",
+   "score": 99.8
+  },
+  {
+   "team": "AIM_alone",
+   "affiliation": "kookmin university",
    "score": 99.8
   },
   {
@@ -52,6 +62,11 @@
    "score": 99.0
   },
   {
+   "team": "QuadCore",
+   "affiliation": "CUET",
+   "score": 98.8
+  },
+  {
    "team": "RaRa_IUBAT",
    "affiliation": "International University of Business Agriculture and Technology (IUBAT)",
    "score": 98.4
@@ -65,11 +80,6 @@
    "team": "StrongWomen",
    "affiliation": "University of Information Technology, VNU-HCM",
    "score": 98.0
-  },
-  {
-   "team": "Maruko",
-   "affiliation": "CUET",
-   "score": 97.8
   },
   {
    "team": "Triple M",
@@ -114,11 +124,6 @@
   {
    "team": "X",
    "affiliation": "BUET",
-   "score": 93.2
-  },
-  {
-   "team": "PromptX",
-   "affiliation": "North South University",
    "score": 93.2
   },
   {
