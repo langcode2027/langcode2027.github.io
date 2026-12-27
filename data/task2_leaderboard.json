@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T21:36:51+00:00",
+ "updated": "2026-12-27T11:38:51+00:00",
  "dev": [
   {
    "team": "cr7goat",
@@ -16,11 +16,11 @@
    "safe_recall": 98.08
   },
   {
-   "team": "NPGL",
-   "affiliation": "University of Information Technology, VNU-HCM",
-   "score": 96.94,
-   "unsafe_recall": 99.1,
-   "safe_recall": 97.84
+   "team": "ctree4113",
+   "affiliation": "Carnegie Mellon University",
+   "score": 96.92,
+   "unsafe_recall": 98.86,
+   "safe_recall": 98.06
   },
   {
    "team": "PromptSentinel",
@@ -28,13 +28,6 @@
    "score": 96.86,
    "unsafe_recall": 99.04,
    "safe_recall": 97.82
-  },
-  {
-   "team": "ctree4113",
-   "affiliation": "Carnegie Mellon University",
-   "score": 96.82,
-   "unsafe_recall": 98.9,
-   "safe_recall": 97.92
   },
   {
    "team": "X",
@@ -46,8 +39,15 @@
   {
    "team": "MAGADIR",
    "affiliation": "TUNI",
-   "score": 96.66,
-   "unsafe_recall": 98.92,
+   "score": 96.78,
+   "unsafe_recall": 99.08,
+   "safe_recall": 97.7
+  },
+  {
+   "team": "NPGL",
+   "affiliation": "University of Information Technology, VNU-HCM",
+   "score": 96.76,
+   "unsafe_recall": 99.02,
    "safe_recall": 97.74
   },
   {
@@ -58,25 +58,11 @@
    "safe_recall": 97.68
   },
   {
-   "team": "Viper",
-   "affiliation": "University of Information Technology, VNU-HCM",
-   "score": 96.6,
-   "unsafe_recall": 98.7,
-   "safe_recall": 97.9
-  },
-  {
    "team": "NSSL-SpringRain555",
    "affiliation": "National Chung Cheng University",
    "score": 96.32,
    "unsafe_recall": 98.98,
    "safe_recall": 97.34
-  },
-  {
-   "team": "HCMUS-DrGuru",
-   "affiliation": "University of Science, VNU-HCM",
-   "score": 96.3,
-   "unsafe_recall": 98.66,
-   "safe_recall": 97.64
   },
   {
    "team": "barebone",
@@ -86,11 +72,11 @@
    "safe_recall": 97.34
   },
   {
-   "team": "KAI2",
-   "affiliation": "UMBC",
-   "score": 96.16,
-   "unsafe_recall": 98.66,
-   "safe_recall": 97.5
+   "team": "HCMUS-DrGuru",
+   "affiliation": "University of Science, VNU-HCM",
+   "score": 96.2,
+   "unsafe_recall": 98.64,
+   "safe_recall": 97.56
   },
   {
    "team": "Wings of Freedom",
@@ -114,6 +100,13 @@
    "safe_recall": 97.58
   },
   {
+   "team": "KAI2",
+   "affiliation": "UMBC",
+   "score": 95.94,
+   "unsafe_recall": 98.58,
+   "safe_recall": 97.36
+  },
+  {
    "team": "Tamsal",
    "affiliation": "Independent",
    "score": 95.88,
@@ -126,6 +119,13 @@
    "score": 95.86,
    "unsafe_recall": 98.38,
    "safe_recall": 97.48
+  },
+  {
+   "team": "Viper",
+   "affiliation": "University of Information Technology, VNU-HCM",
+   "score": 95.84,
+   "unsafe_recall": 98.72,
+   "safe_recall": 97.12
   },
   {
    "team": "daydayup",
@@ -172,9 +172,9 @@
   {
    "team": "FAGJ",
    "affiliation": "DUT",
-   "score": 95.4,
-   "unsafe_recall": 98.1,
-   "safe_recall": 97.3
+   "score": 95.34,
+   "unsafe_recall": 98.46,
+   "safe_recall": 96.88
   },
   {
    "team": "BUPTer",
@@ -240,6 +240,13 @@
    "safe_recall": 96.96
   },
   {
+   "team": "mukti",
+   "affiliation": "uiu",
+   "score": 94.88,
+   "unsafe_recall": 98.12,
+   "safe_recall": 96.76
+  },
+  {
    "team": "BYF-Eval",
    "affiliation": "Independent Researcher",
    "score": 94.78,
@@ -268,6 +275,13 @@
    "safe_recall": 96.7
   },
   {
+   "team": "Prompt Patrol",
+   "affiliation": "UNT",
+   "score": 94.54,
+   "unsafe_recall": 98.02,
+   "safe_recall": 96.52
+  },
+  {
    "team": "Wellness",
    "affiliation": "Independent Researcher",
    "score": 94.46,
@@ -280,13 +294,6 @@
    "score": 94.44,
    "unsafe_recall": 98.18,
    "safe_recall": 96.26
-  },
-  {
-   "team": "Prompt Patrol",
-   "affiliation": "UNT",
-   "score": 94.38,
-   "unsafe_recall": 97.72,
-   "safe_recall": 96.66
   },
   {
    "team": "AICOE-Tredence",
@@ -343,13 +350,6 @@
    "score": 93.5,
    "unsafe_recall": 99.08,
    "safe_recall": 94.42
-  },
-  {
-   "team": "mukti",
-   "affiliation": "uiu",
-   "score": 92.98,
-   "unsafe_recall": 98.04,
-   "safe_recall": 94.94
   },
   {
    "team": "Marsam",
@@ -520,6 +520,13 @@
    "safe_recall": 90.66
   },
   {
+   "team": "AI4PC-Howard University",
+   "affiliation": "Howard University",
+   "score": 84.28,
+   "unsafe_recall": 94.98,
+   "safe_recall": 89.3
+  },
+  {
    "team": ".",
    "affiliation": ".",
    "score": 84.22,
@@ -581,13 +588,6 @@
    "score": 78.5,
    "unsafe_recall": 93.7,
    "safe_recall": 84.8
-  },
-  {
-   "team": "AI4PC-Howard University",
-   "affiliation": "Howard University",
-   "score": 77.52,
-   "unsafe_recall": 91.28,
-   "safe_recall": 86.24
   },
   {
    "team": "SalahLazz",
