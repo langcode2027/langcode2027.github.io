@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T13:49:01+00:00",
+ "updated": "2026-12-28T21:37:09+00:00",
  "dev": [
   {
    "team": "ctree4113",
@@ -32,6 +32,11 @@
    "score": 100.0
   },
   {
+   "team": "LostInCompilation",
+   "affiliation": "N/A",
+   "score": 100.0
+  },
+  {
    "team": "Tamsal",
    "affiliation": "Independent",
    "score": 99.8
@@ -40,11 +45,6 @@
    "team": "SOLID",
    "affiliation": "IUBAT - International University of Business Agriculture and Technology",
    "score": 99.8
-  },
-  {
-   "team": "LostInCompilation",
-   "affiliation": "N/A",
-   "score": 99.6
   },
   {
    "team": "Niharika Rao",
@@ -107,14 +107,14 @@
    "score": 96.0
   },
   {
+   "team": "ARS",
+   "affiliation": "KUET",
+   "score": 94.8
+  },
+  {
    "team": "Solace",
    "affiliation": "BUET",
    "score": 94.6
-  },
-  {
-   "team": "Ariyan",
-   "affiliation": "KUET",
-   "score": 93.8
   },
   {
    "team": "Semantix",
