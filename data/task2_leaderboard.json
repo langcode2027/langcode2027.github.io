@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T13:22:10+00:00",
+ "updated": "2026-12-29T21:36:59+00:00",
  "dev": [
   {
    "team": "cr7goat",
@@ -11,9 +11,9 @@
   {
    "team": "NPGL",
    "affiliation": "University of Information Technology, VNU-HCM",
-   "score": 97.6,
-   "unsafe_recall": 99.38,
-   "safe_recall": 98.22
+   "score": 98.02,
+   "unsafe_recall": 99.62,
+   "safe_recall": 98.4
   },
   {
    "team": "CUET_AL_Masaar",
@@ -100,6 +100,13 @@
    "safe_recall": 97.7
   },
   {
+   "team": "KAI2",
+   "affiliation": "UMBC",
+   "score": 96.12,
+   "unsafe_recall": 98.8,
+   "safe_recall": 97.32
+  },
+  {
    "team": "BUPTer",
    "affiliation": "Beijing University of Posts and Telecommunications",
    "score": 96.12,
@@ -112,13 +119,6 @@
    "score": 96.12,
    "unsafe_recall": 98.36,
    "safe_recall": 97.76
-  },
-  {
-   "team": "KAI2",
-   "affiliation": "UMBC",
-   "score": 96.1,
-   "unsafe_recall": 98.64,
-   "safe_recall": 97.46
   },
   {
    "team": "Mula-Pudding",
@@ -226,6 +226,20 @@
    "safe_recall": 97.24
   },
   {
+   "team": "SafeCode",
+   "affiliation": "University of North Texas",
+   "score": 95.36,
+   "unsafe_recall": 98.54,
+   "safe_recall": 96.82
+  },
+  {
+   "team": "LostInCompilation",
+   "affiliation": "N/A",
+   "score": 95.32,
+   "unsafe_recall": 98.52,
+   "safe_recall": 96.8
+  },
+  {
    "team": "TREDENCE_AICOE",
    "affiliation": "TREDENCE",
    "score": 95.3,
@@ -317,18 +331,11 @@
    "safe_recall": 97.38
   },
   {
-   "team": "Prompt Patrol",
-   "affiliation": "UNT",
-   "score": 94.54,
-   "unsafe_recall": 98.02,
-   "safe_recall": 96.52
-  },
-  {
    "team": "Null Hypothesis",
    "affiliation": "KUET",
-   "score": 94.44,
-   "unsafe_recall": 98.18,
-   "safe_recall": 96.26
+   "score": 94.54,
+   "unsafe_recall": 98.46,
+   "safe_recall": 96.08
   },
   {
    "team": "AICOE-Tredence",
@@ -352,11 +359,11 @@
    "safe_recall": 96.56
   },
   {
-   "team": "SafeCode",
-   "affiliation": "University of North Texas",
-   "score": 93.92,
-   "unsafe_recall": 97.38,
-   "safe_recall": 96.54
+   "team": "Prompt Patrol",
+   "affiliation": "UNT",
+   "score": 93.88,
+   "unsafe_recall": 98.18,
+   "safe_recall": 95.7
   },
   {
    "team": "lazyraisin",
@@ -371,13 +378,6 @@
    "score": 93.74,
    "unsafe_recall": 97.62,
    "safe_recall": 96.12
-  },
-  {
-   "team": "LostInCompilation",
-   "affiliation": "N/A",
-   "score": 93.72,
-   "unsafe_recall": 97.96,
-   "safe_recall": 95.76
   },
   {
    "team": "VNNZ",
@@ -658,6 +658,13 @@
    "score": 74.64,
    "unsafe_recall": 91.02,
    "safe_recall": 83.62
+  },
+  {
+   "team": "FAGJ",
+   "affiliation": "DUT",
+   "score": 74.6,
+   "unsafe_recall": 91.12,
+   "safe_recall": 83.48
   },
   {
    "team": "latent-detection",
