@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T21:37:09+00:00",
+ "updated": "2026-12-29T13:13:36+00:00",
  "dev": [
   {
    "team": "ctree4113",
@@ -49,6 +49,11 @@
   {
    "team": "Niharika Rao",
    "affiliation": "Independent Researcher",
+   "score": 99.6
+  },
+  {
+   "team": "UNT_Alpha",
+   "affiliation": "University of North Texas",
    "score": 99.6
   },
   {
