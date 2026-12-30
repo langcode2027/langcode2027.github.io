@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T21:36:59+00:00",
+ "updated": "2026-12-30T12:27:23+00:00",
  "dev": [
   {
    "team": "ctree4113",
@@ -152,6 +152,11 @@
    "score": 60.0
   },
   {
+   "team": "Yukti",
+   "affiliation": "Birmingham City University",
+   "score": 56.4
+  },
+  {
    "team": "zwei4tai",
    "affiliation": "up, ncr",
    "score": 52.2
@@ -160,11 +165,6 @@
    "team": "Knight Fork",
    "affiliation": "Independent",
    "score": 51.6
-  },
-  {
-   "team": "Yukti",
-   "affiliation": "Birmingham City University",
-   "score": 46.6
   },
   {
    "team": "IIT Patna",
