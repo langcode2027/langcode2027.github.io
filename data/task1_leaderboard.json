@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T12:27:23+00:00",
+ "updated": "2026-12-30T21:36:17+00:00",
  "dev": [
   {
    "team": "ctree4113",
@@ -45,6 +45,11 @@
    "team": "SOLID",
    "affiliation": "IUBAT - International University of Business Agriculture and Technology",
    "score": 99.8
+  },
+  {
+   "team": "sunny",
+   "affiliation": "Independent",
+   "score": 99.6
   },
   {
    "team": "Niharika Rao",

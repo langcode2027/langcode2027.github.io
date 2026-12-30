@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T12:37:19+00:00",
+ "updated": "2026-12-30T21:36:17+00:00",
  "dev": [
   {
    "team": "cr7goat",
@@ -9,18 +9,18 @@
    "safe_recall": 98.96
   },
   {
+   "team": "NPGL",
+   "affiliation": "University of Information Technology, VNU-HCM",
+   "score": 98.1,
+   "unsafe_recall": 99.6,
+   "safe_recall": 98.5
+  },
+  {
    "team": "CUET_AL_Masaar",
    "affiliation": "CUET",
    "score": 97.48,
    "unsafe_recall": 99.4,
    "safe_recall": 98.08
-  },
-  {
-   "team": "NPGL",
-   "affiliation": "University of Information Technology, VNU-HCM",
-   "score": 97.38,
-   "unsafe_recall": 99.36,
-   "safe_recall": 98.02
   },
   {
    "team": "ctree4113",
@@ -51,6 +51,13 @@
    "safe_recall": 97.7
   },
   {
+   "team": "LostInCompilation",
+   "affiliation": "N/A",
+   "score": 96.7,
+   "unsafe_recall": 98.96,
+   "safe_recall": 97.74
+  },
+  {
    "team": "KKL",
    "affiliation": "GaTech",
    "score": 96.64,
@@ -77,13 +84,6 @@
    "score": 96.4,
    "unsafe_recall": 98.52,
    "safe_recall": 97.88
-  },
-  {
-   "team": "Tredence_AICOE",
-   "affiliation": "Tredence",
-   "score": 96.34,
-   "unsafe_recall": 98.84,
-   "safe_recall": 97.5
   },
   {
    "team": "NSSL-SpringRain555",
@@ -171,10 +171,10 @@
   },
   {
    "team": "SafeCode",
-   "affiliation": "University of North Texas",
-   "score": 95.8,
-   "unsafe_recall": 98.92,
-   "safe_recall": 96.88
+   "affiliation": "UNT",
+   "score": 95.84,
+   "unsafe_recall": 99.12,
+   "safe_recall": 96.72
   },
   {
    "team": "zehan",
@@ -189,6 +189,13 @@
    "score": 95.7,
    "unsafe_recall": 98.52,
    "safe_recall": 97.18
+  },
+  {
+   "team": "Modgenix",
+   "affiliation": "NA",
+   "score": 95.7,
+   "unsafe_recall": 98.36,
+   "safe_recall": 97.34
   },
   {
    "team": "mukti",
@@ -226,13 +233,6 @@
    "safe_recall": 97.32
   },
   {
-   "team": "LostInCompilation",
-   "affiliation": "N/A",
-   "score": 95.46,
-   "unsafe_recall": 98.22,
-   "safe_recall": 97.24
-  },
-  {
    "team": "masterqwen",
    "affiliation": "",
    "score": 95.4,
@@ -261,6 +261,13 @@
    "safe_recall": 97.0
   },
   {
+   "team": "Guard",
+   "affiliation": "University of Georgia",
+   "score": 95.2,
+   "unsafe_recall": 98.38,
+   "safe_recall": 96.82
+  },
+  {
    "team": "CUET_Synthetica",
    "affiliation": "Chittagong University Of Engineering And Technology",
    "score": 95.16,
@@ -280,13 +287,6 @@
    "score": 94.94,
    "unsafe_recall": 98.4,
    "safe_recall": 96.54
-  },
-  {
-   "team": "Guard",
-   "affiliation": "University of Georgia",
-   "score": 94.94,
-   "unsafe_recall": 98.38,
-   "safe_recall": 96.56
   },
   {
    "team": "team-halmstad",
@@ -324,6 +324,13 @@
    "safe_recall": 96.32
   },
   {
+   "team": "Prompt Patrol",
+   "affiliation": "UNT",
+   "score": 94.6,
+   "unsafe_recall": 97.94,
+   "safe_recall": 96.66
+  },
+  {
    "team": "Suraj Ranganath",
    "affiliation": "UC San Diego",
    "score": 94.6,
@@ -345,13 +352,6 @@
    "safe_recall": 97.16
   },
   {
-   "team": "Modgenix",
-   "affiliation": "NA",
-   "score": 94.34,
-   "unsafe_recall": 98.3,
-   "safe_recall": 96.04
-  },
-  {
    "team": "hh-coder",
    "affiliation": "Halmstad University",
    "score": 94.34,
@@ -364,13 +364,6 @@
    "score": 93.98,
    "unsafe_recall": 97.86,
    "safe_recall": 96.12
-  },
-  {
-   "team": "Prompt Patrol",
-   "affiliation": "UNT",
-   "score": 93.88,
-   "unsafe_recall": 98.18,
-   "safe_recall": 95.7
   },
   {
    "team": "lazyraisin",
@@ -422,6 +415,13 @@
    "safe_recall": 96.14
   },
   {
+   "team": "Tredence_AICOE",
+   "affiliation": "Tredence",
+   "score": 92.54,
+   "unsafe_recall": 95.76,
+   "safe_recall": 96.78
+  },
+  {
    "team": "Sedan Group",
    "affiliation": "University Of Luxembourg",
    "score": 92.18,
@@ -459,9 +459,9 @@
   {
    "team": "CodeKotha",
    "affiliation": "Chittagong University of Engineering & Technology",
-   "score": 90.76,
-   "unsafe_recall": 98.24,
-   "safe_recall": 92.52
+   "score": 90.74,
+   "unsafe_recall": 98.1,
+   "safe_recall": 92.64
   },
   {
    "team": "SOLID",
@@ -497,6 +497,13 @@
    "score": 88.36,
    "unsafe_recall": 95.28,
    "safe_recall": 93.08
+  },
+  {
+   "team": "Rubicon",
+   "affiliation": "Independent Researcher",
+   "score": 87.88,
+   "unsafe_recall": 94.84,
+   "safe_recall": 93.04
   },
   {
    "team": "onlypv",
