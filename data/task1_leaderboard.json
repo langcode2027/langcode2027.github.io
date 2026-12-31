@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T21:36:17+00:00",
+ "updated": "2026-12-31T12:49:13+00:00",
  "dev": [
   {
    "team": "ctree4113",
@@ -39,6 +39,11 @@
   {
    "team": "Tamsal",
    "affiliation": "Independent",
+   "score": 99.8
+  },
+  {
+   "team": "koshi",
+   "affiliation": "",
    "score": 99.8
   },
   {
@@ -107,6 +112,11 @@
    "score": 96.4
   },
   {
+   "team": "ReadOrGuess",
+   "affiliation": "Independent Researcher",
+   "score": 96.2
+  },
+  {
    "team": "SAA",
    "affiliation": "BRAC University",
    "score": 96.0
@@ -115,6 +125,11 @@
    "team": "quitran",
    "affiliation": "University of Information Technology, VNU-HCM (UIT)",
    "score": 96.0
+  },
+  {
+   "team": "Melon Pie",
+   "affiliation": "Chittagong University of Engineering and Technology",
+   "score": 95.0
   },
   {
    "team": "ARS",
