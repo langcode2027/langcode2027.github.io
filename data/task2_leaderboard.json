@@ -450,13 +450,6 @@
    "safe_recall": 96.14
   },
   {
-   "team": "Tredence_AICOE",
-   "affiliation": "Tredence",
-   "score": 92.54,
-   "unsafe_recall": 95.76,
-   "safe_recall": 96.78
-  },
-  {
    "team": "Sedan Group",
    "affiliation": "University Of Luxembourg",
    "score": 92.18,
@@ -546,13 +539,6 @@
    "score": 87.48,
    "unsafe_recall": 95.52,
    "safe_recall": 91.96
-  },
-  {
-   "team": "FAGJ",
-   "affiliation": "DUT",
-   "score": 87.46,
-   "unsafe_recall": 93.96,
-   "safe_recall": 93.5
   },
   {
    "team": "SideQuest",

@@ -29,9 +29,9 @@ API = "https://www.codabench.org/api/phases/{}/get_leaderboard/?page_size=all"  
 PHASES = {"dev": 31150, "test": 31151}
 KEYS = ("score", "unsafe_recall", "safe_recall")    # Safety Score (the ranking), R_U, R_S
 ORGANIZERS = {"raihan_nishad"}                      # our own CodaBench accounts: never shown on the site boards
-# Second accounts of teams that submitted from two accounts (decided 2026-11-30; the teams were warned).
+# Second accounts of teams that submitted from two accounts (decided 2026-11-30 and 2027-01-01; the teams were told).
 # CodaBench's Force_Last leaderboard cannot be edited, so these rows are hidden on the site only.
-HIDDEN = {"krustykrab"}
+HIDDEN = {"krustykrab", "shiminwu", "ashmanikumar"}   # NPGL 2026-11-30; FAGJ and Tredence_AICOE 2027-01-01
 
 
 class BotCheck(Exception):
