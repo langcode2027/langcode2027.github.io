@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T21:37:20+00:00",
+ "updated": "2027-01-02T11:52:10+00:00",
  "dev": [
   {
    "team": "ctree4113",
@@ -92,14 +92,14 @@
    "score": 98.0
   },
   {
-   "team": "StrongWomen",
-   "affiliation": "University of Information Technology, VNU-HCM",
+   "team": "Triple M",
+   "affiliation": "KUET",
    "score": 98.0
   },
   {
-   "team": "Triple M",
-   "affiliation": "KUET",
-   "score": 97.8
+   "team": "StrongWomen",
+   "affiliation": "University of Information Technology, VNU-HCM",
+   "score": 98.0
   },
   {
    "team": "A",
@@ -167,14 +167,14 @@
    "score": 67.8
   },
   {
+   "team": "Yukti",
+   "affiliation": "Birmingham City University",
+   "score": 62.6
+  },
+  {
    "team": "quantum_quest",
    "affiliation": "University Of Asia Pacific",
    "score": 60.0
-  },
-  {
-   "team": "Yukti",
-   "affiliation": "Birmingham City University",
-   "score": 56.4
   },
   {
    "team": "zwei4tai",
